@@ -1,0 +1,4 @@
+hypothesis,test,n,statistic,statistic_name,p_value,effect,effect_name,ci_low,ci_high,ci_method,median,extra
+H-A1,one-sided Wilcoxon signed-rank (H1: median > 0),66,1832.0,W+,1.734130517792903e-06,0.956870249304515,mean change (pp),0.5663560507135079,1.3780460207645038,"bootstrap percentile, 10,000 resamples, seed 20261126",0.5031569451961725,counties with increase 49/66; matched-pairs rank-biserial 0.657
+H-A2,"global Moran's I, queen contiguity (row-standardized), 999 permutations (one-sided, I > 0)",66,0.43644078377040224,Moran's I,0.001,0.43644078377040224,Moran's I,,,permutation reference distribution,,E[I] = -0.0154; z_sim = 6.031; islands = 0
+H-A3,two-sided Mann–Whitney U (West vs East River),66,425.0,U (West),0.4261829384300867,-0.1108799027238696,"difference in medians, West − East (pp)",-0.7151940246004034,0.3937905799834844,"bootstrap percentile, 10,000 resamples",,"n West 22, n East 44; median West 0.4330, East 0.5438; rank-biserial 0.122"

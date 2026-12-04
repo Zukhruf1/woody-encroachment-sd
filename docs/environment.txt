@@ -1,0 +1,16 @@
+﻿date: 2026-11-26T15:21:10.6018554+05:00
+os: Microsoft Windows 11 Pro 10.0.26300
+python: Python 3.12.13
+R: R version 4.5.3 (2026-03-11 ucrt)
+git: git version 2.53.0.windows.1
+make: GNU Make 4.4.1
+pandoc: pandoc 3.14
+node: v26.7.0
+stata-mp: absent
+stata-se: absent
+stata: absent
+StataSE-64: absent
+matlab: absent
+qgis: absent
+ArcGISPro: absent
+Program Files scan for Stata/ArcGIS/QGIS/MATLAB: 0 matches

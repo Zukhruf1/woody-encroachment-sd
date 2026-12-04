@@ -1,0 +1,13 @@
+source,step,rows_in,rows_out,values_recoded,values_flagged,reason
+BEA_deflator,all,561888,47,47,0,A191RD annual; commas stripped; factor to 2025 dollars
+D10_nrcs_payment,all,20,20,0,0,"parsed scenario reports + payment schedule; '$' and ',' stripped; HU/PR rate types pivoted; unmatched names kept with NA"
+D14_D16_nass_census,all,104419,132,751,76,"domain TOTAL; selected 12 items; suppression codes→NA+flag; commas stripped; Shannon→46102 mapped 0; malformed non-TOTAL source rows dropped: {'census_2017_ag_land_state.csv': 4, 'census_2017_farm_operations_state.csv': 6}"
+D15_nass_grazing_fee,all,169,48,0,0,"SD state per-AUM / cow-calf / per-head monthly rates and state pasture rent, wide by year"
+D1_D6_rap_nlcd_zonal,all,284307968,159309,0,66535800,RAP nearest-resampled to NLCD 30 m EPSG:5070 grid; RAP nodata 255 excluded (flagged count = masked pixels with RAP nodata); histograms by county×year×mask
+D3_wlfw,all,2178,66,0,0,county tables reshaped to one row per county; loss % = yieldGap/(biomass+yieldGap) as on report map
+D5_tiger,all,3235,66,0,0,filtered STATEFP 46; reprojected to EPSG:5070; ALAND m2 → acres
+D7_nass_rent,all,2368,1043,0,0,pasture rent county rows; 27 'other (combined) counties' rows excluded (no county key); Shannon→46102 mapped 0
+D8_D11_regions,all,66,66,0,6,"SDSU regions (manual from Fig.1/App.Table 2), West River = NW+SW+SC (22), GPGI digitized (22 counties, borderline flagged); SDSU pasture rents parsed 45 rows; ASD mismatches 0"
+D9_nrcs_fa,all,1168876,66,1215,58,"SD EQIP 314/338, certification_fy Total, FY2014–2023; absent practice-year rows → 0 (flag); suppressed → NA (flag); Shannon 46113→46102"
+LANDFIRE_bps,all,284307968,284307968,284307968,34403,"BPS VALUE→class via GROUPVEG (forest: Conifer, Hardwood, Hardwood-Conifer; riparian separate); nearest-resampled to NLCD grid (15 m offset)"
+T2_county_panel,all,66,66,2,177,1:1 merges on fips (asserted); rent fallback to SDSU region where NASS county rent missing; all NA explained by *_flag

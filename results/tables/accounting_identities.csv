@@ -1,0 +1,30 @@
+identity,rule,county_sum,state_total,suppressed,status
+EQIP 314 FY2014,county sum (published) ≤ state; suppressed counties listed,"19 practices; $104,273.14","28 practices; $176,668.60",46023;46051;46053;46081;46085,PASS
+EQIP 338 FY2014,county sum (published) ≤ state; suppressed counties listed,0 practices; $0.00,"7 practices; $1,959.76",46051;46057,PASS
+EQIP 314 FY2015,county sum (published) ≤ state; suppressed counties listed,"19 practices; $159,225.05","29 practices; $363,019.63",46023;46053,PASS
+EQIP 338 FY2015,state total suppressed in source; identity cannot be checked,0 practices; $0.00,nan practices; $nan,46035,NOT_CHECKABLE
+EQIP 314 FY2016,county sum (published) ≤ state; suppressed counties listed,"52 practices; $350,451.06","56 practices; $360,364.40",46033;46067;46103,PASS
+EQIP 338 FY2016,county sum = state,0 practices; $0.00,0 practices; $0.00,,PASS
+EQIP 314 FY2017,county sum (published) ≤ state; suppressed counties listed,"25 practices; $136,109.36","27 practices; $141,963.40",46009;46087,PASS
+EQIP 338 FY2017,state total suppressed in source; identity cannot be checked,0 practices; $0.00,nan practices; $nan,46087,NOT_CHECKABLE
+EQIP 314 FY2018,county sum (published) ≤ state; suppressed counties listed,"37 practices; $212,539.74","52 practices; $233,999.73",46019;46029;46047;46087;46103;46135,PASS
+EQIP 338 FY2018,county sum = state,"12 practices; $3,732.31","12 practices; $3,732.31",,PASS
+EQIP 314 FY2019,county sum (published) ≤ state; suppressed counties listed,"85 practices; $374,588.96","92 practices; $392,442.24",46013;46019;46103,PASS
+EQIP 338 FY2019,state total suppressed in source; identity cannot be checked,0 practices; $0.00,nan practices; $nan,46013,NOT_CHECKABLE
+EQIP 314 FY2020,county sum (published) ≤ state; suppressed counties listed,"31 practices; $142,609.36","40 practices; $153,980.74",46015;46047;46081;46087;46135,PASS
+EQIP 338 FY2020,county sum = state,0 practices; $0.00,0 practices; $0.00,,PASS
+EQIP 314 FY2021,county sum (published) ≤ state; suppressed counties listed,"62 practices; $243,671.86","73 practices; $286,735.64",46009;46033;46085;46103,PASS
+EQIP 338 FY2021,county sum (published) ≤ state; suppressed counties listed,0 practices; $0.00,"11 practices; $3,222.97",46013;46023;46037;46049;46051,PASS
+EQIP 314 FY2022,county sum (published) ≤ state; suppressed counties listed,"57 practices; $286,580.19","68 practices; $306,663.86",46015;46021;46029;46037;46057;46061;46081,PASS
+EQIP 338 FY2022,county sum (published) ≤ state; suppressed counties listed,0 practices; $0.00,"11 practices; $38,302.00",46023;46037;46061;46111,PASS
+EQIP 314 FY2023,county sum (published) ≤ state; suppressed counties listed,"74 practices; $266,692.26","80 practices; $272,236.89",46003;46029,PASS
+EQIP 338 FY2023,county sum (published) ≤ state; suppressed counties listed,"5 practices; $17,004.00","13 practices; $19,287.00",46021;46025;46041;46095;46135,PASS
+Census 2017 cattle_head,county sum = state total,"3,988,183","3,988,183",,PASS
+Census 2022 cattle_head,county sum = state total,"3,478,908","3,478,908",,PASS
+Census 2017 rotgraze_ops,county sum = state total,"4,449","4,449",,PASS
+Census 2022 rotgraze_ops,county sum = state total,"3,676","3,676",,PASS
+Census 2017 cattle_ops,county sum = state total,"13,928","13,928",,PASS
+Census 2022 cattle_ops,county sum = state total,"11,304","11,304",,PASS
+Census 2017 beef_cows_head,county sum (published) ≤ state; suppressed listed,"1,300,000","1,799,801",46003;46005;46009;46015;46025;46027;46031;46041;46045;46049;46059;46089;46091;46097;46102;46107;46111,PASS
+Census 2022 beef_cows_head,county sum (published) ≤ state; suppressed listed,"1,040,376","1,538,320",46005;46007;46013;46015;46017;46021;46025;46027;46037;46045;46049;46055;46059;46061;46065;46067;46077;46083;46087;46091;46097;46103;46109;46115;46119;46129,PASS
+rangeland acres ≤ county land area (TIGER ALAND),all 66 counties,max ratio 0.9777 (Custer),,,PASS

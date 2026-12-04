@@ -1,0 +1,2 @@
+"county","fips","cost_set","infestation","eqip","npv_script","npv_hand","abs_diff","implementation_script","implementation_hand"
+"Gregory","46053","mechanical","medium",FALSE,-350.456959040166,-350.456959040165,1.13686837721616e-13,"Python src/03_analysis/partB_budget.py","R src/03_analysis/partB_check.R"

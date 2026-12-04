@@ -1,0 +1,289 @@
+cost_set,sdsu_region,threshold_pct,infestation,npv_usd_per_ac
+mechanical,Central,5,low,-116.51189038173631
+mechanical,Central,5,medium,-490.24394139778093
+mechanical,Central,5,heavy,-590.3511804327902
+mechanical,Central,10,low,-107.47272024727604
+mechanical,Central,10,medium,-477.2178650232154
+mechanical,Central,10,heavy,-576.8753082242669
+mechanical,Central,20,low,-92.4576919201093
+mechanical,Central,20,medium,-461.36893998658104
+mechanical,Central,20,heavy,-563.376089792488
+mechanical,East Central,5,low,-117.36992819002911
+mechanical,East Central,5,medium,-491.30693519274723
+mechanical,East Central,5,heavy,-595.3881000738828
+mechanical,East Central,10,low,-110.14977791724792
+mechanical,East Central,10,medium,-482.68380647133455
+mechanical,East Central,10,heavy,-585.5978020844964
+mechanical,East Central,20,low,-98.06807393837664
+mechanical,East Central,20,medium,-469.93398250379903
+mechanical,East Central,20,heavy,-568.6896787450191
+mechanical,North Central,5,low,-123.57641589085301
+mechanical,North Central,5,medium,-504.2178892631491
+mechanical,North Central,5,heavy,-630.321441063674
+mechanical,North Central,10,low,-122.2935959270327
+mechanical,North Central,10,medium,-502.3549893571295
+mechanical,North Central,10,heavy,-628.0576001787266
+mechanical,North Central,20,low,-119.98921855509491
+mechanical,North Central,20,medium,-499.8363149444102
+mechanical,North Central,20,heavy,-625.5470932805057
+mechanical,Northeast,5,low,-108.1254290105863
+mechanical,Northeast,5,medium,-467.3798159927831
+mechanical,Northeast,5,heavy,-509.5563527086706
+mechanical,Northeast,10,low,-91.59807940228563
+mechanical,Northeast,10,medium,-439.8856421717178
+mechanical,Northeast,10,heavy,-484.15988509782596
+mechanical,Northeast,20,low,-60.98724864733911
+mechanical,Northeast,20,medium,-400.3847143161267
+mechanical,Northeast,20,heavy,-468.7333451745351
+mechanical,Northwest,5,low,-98.20320864278575
+mechanical,Northwest,5,medium,-418.8566035701699
+mechanical,Northwest,5,heavy,-472.8142576405401
+mechanical,Northwest,10,low,-77.3600363798753
+mechanical,Northwest,10,medium,-402.78674981156684
+mechanical,Northwest,10,heavy,-465.6338662620352
+mechanical,Northwest,20,low,-54.03346599698067
+mechanical,Northwest,20,medium,-388.68970428518713
+mechanical,Northwest,20,heavy,-459.91431538221826
+mechanical,South Central,5,low,-100.38854852252726
+mechanical,South Central,5,medium,-445.31103722209997
+mechanical,South Central,5,heavy,-471.99079488711993
+mechanical,South Central,10,low,-77.70631078678491
+mechanical,South Central,10,medium,-416.00003314437436
+mechanical,South Central,10,heavy,-447.75880656716146
+mechanical,South Central,20,low,-39.984983854261735
+mechanical,South Central,20,medium,-379.0942237273016
+mechanical,South Central,20,heavy,-418.65349078269196
+mechanical,Southeast,5,low,-100.3681504765154
+mechanical,Southeast,5,medium,-448.07505652596967
+mechanical,Southeast,5,heavy,-471.7737131338901
+mechanical,Southeast,10,low,-77.55659730353787
+mechanical,Southeast,10,medium,-419.92223400319904
+mechanical,Southeast,10,heavy,-442.733387170185
+mechanical,Southeast,20,low,-42.16116073341975
+mechanical,Southeast,20,medium,-382.9214086890682
+mechanical,Southeast,20,heavy,-412.21190991752474
+mechanical,Southwest,5,low,-93.8559328439091
+mechanical,Southwest,5,medium,-414.8986087978322
+mechanical,Southwest,5,heavy,-477.0642379036844
+mechanical,Southwest,10,low,-74.2903538148483
+mechanical,Southwest,10,medium,-401.0057336221722
+mechanical,Southwest,10,heavy,-471.51725271230436
+mechanical,Southwest,20,low,-46.8458732035332
+mechanical,Southwest,20,medium,-385.9449836491105
+mechanical,Southwest,20,heavy,-465.52624821386587
+fire,Central,5,low,-90.02757389113246
+fire,Central,5,medium,-82.44962490717694
+fire,Central,5,heavy,-590.3511804327902
+fire,Central,10,low,-80.98840375667217
+fire,Central,10,medium,-69.42354853261153
+fire,Central,10,heavy,-576.8753082242669
+fire,Central,20,low,-65.97337542950547
+fire,Central,20,medium,-53.574623495977136
+fire,Central,20,heavy,-563.376089792488
+fire,East Central,5,low,-90.88561169942525
+fire,East Central,5,medium,-83.51261870214334
+fire,East Central,5,heavy,-595.3881000738828
+fire,East Central,10,low,-83.66546142664407
+fire,East Central,10,medium,-74.88948998073069
+fire,East Central,10,heavy,-585.5978020844964
+fire,East Central,20,low,-71.5837574477728
+fire,East Central,20,medium,-62.13966601319522
+fire,East Central,20,heavy,-568.6896787450191
+fire,North Central,5,low,-97.09209940024915
+fire,North Central,5,medium,-96.42357277254536
+fire,North Central,5,heavy,-630.321441063674
+fire,North Central,10,low,-95.80927943642885
+fire,North Central,10,medium,-94.5606728665256
+fire,North Central,10,heavy,-628.0576001787266
+fire,North Central,20,low,-93.50490206449106
+fire,North Central,20,medium,-92.0419984538063
+fire,North Central,20,heavy,-625.5470932805057
+fire,Northeast,5,low,-81.64111251998246
+fire,Northeast,5,medium,-59.58549950217928
+fire,Northeast,5,heavy,-509.5563527086706
+fire,Northeast,10,low,-65.11376291168179
+fire,Northeast,10,medium,-32.091325681113965
+fire,Northeast,10,heavy,-484.15988509782596
+fire,Northeast,20,low,-34.50293215673525
+fire,Northeast,20,medium,7.409602174477129
+fire,Northeast,20,heavy,-468.7333451745351
+fire,Northwest,5,low,-71.71889215218188
+fire,Northwest,5,medium,-11.06228707956601
+fire,Northwest,5,heavy,-472.8142576405401
+fire,Northwest,10,low,-50.87571988927148
+fire,Northwest,10,medium,5.00756667903708
+fire,Northwest,10,heavy,-465.6338662620352
+fire,Northwest,20,low,-27.54914950637682
+fire,Northwest,20,medium,19.10461220541666
+fire,Northwest,20,heavy,-459.91431538221826
+fire,South Central,5,low,-73.90423203192341
+fire,South Central,5,medium,-37.516720731496136
+fire,South Central,5,heavy,-471.99079488711993
+fire,South Central,10,low,-51.22199429618108
+fire,South Central,10,medium,-8.205716653770489
+fire,South Central,10,heavy,-447.75880656716146
+fire,South Central,20,low,-13.500667363657904
+fire,South Central,20,medium,28.700092763302262
+fire,South Central,20,heavy,-418.65349078269196
+fire,Southeast,5,low,-73.88383398591154
+fire,Southeast,5,medium,-40.28074003536583
+fire,Southeast,5,heavy,-471.7737131338901
+fire,Southeast,10,low,-51.072280812934025
+fire,Southeast,10,medium,-12.127917512595197
+fire,Southeast,10,heavy,-442.733387170185
+fire,Southeast,20,low,-15.676844242815902
+fire,Southeast,20,medium,24.87290780153571
+fire,Southeast,20,heavy,-412.21190991752474
+fire,Southwest,5,low,-67.37161635330526
+fire,Southwest,5,medium,-7.104292307228347
+fire,Southwest,5,heavy,-477.0642379036844
+fire,Southwest,10,low,-47.80603732424442
+fire,Southwest,10,medium,6.7885828684316465
+fire,Southwest,10,heavy,-471.51725271230436
+fire,Southwest,20,low,-20.361556712929353
+fire,Southwest,20,medium,21.849332841493315
+fire,Southwest,20,heavy,-465.52624821386587
+fire_steep,Central,5,low,-162.65367030046667
+fire_steep,Central,5,medium,-155.0757213165111
+fire_steep,Central,5,heavy,-590.3511804327902
+fire_steep,Central,10,low,-153.61450016600637
+fire_steep,Central,10,medium,-142.04964494194576
+fire_steep,Central,10,heavy,-576.8753082242669
+fire_steep,Central,20,low,-138.59947183883963
+fire_steep,Central,20,medium,-126.20071990531129
+fire_steep,Central,20,heavy,-563.376089792488
+fire_steep,East Central,5,low,-163.51170810875942
+fire_steep,East Central,5,medium,-156.1387151114775
+fire_steep,East Central,5,heavy,-595.3881000738828
+fire_steep,East Central,10,low,-156.2915578359782
+fire_steep,East Central,10,medium,-147.5155863900648
+fire_steep,East Central,10,heavy,-585.5978020844964
+fire_steep,East Central,20,low,-144.20985385710696
+fire_steep,East Central,20,medium,-134.76576242252935
+fire_steep,East Central,20,heavy,-568.6896787450191
+fire_steep,North Central,5,low,-169.71819580958328
+fire_steep,North Central,5,medium,-169.0496691818795
+fire_steep,North Central,5,heavy,-630.321441063674
+fire_steep,North Central,10,low,-168.43537584576293
+fire_steep,North Central,10,medium,-167.18676927585972
+fire_steep,North Central,10,heavy,-628.0576001787266
+fire_steep,North Central,20,low,-166.1309984738252
+fire_steep,North Central,20,medium,-164.6680948631405
+fire_steep,North Central,20,heavy,-625.5470932805057
+fire_steep,Northeast,5,low,-154.2672089293166
+fire_steep,Northeast,5,medium,-132.21159591151346
+fire_steep,Northeast,5,heavy,-509.5563527086706
+fire_steep,Northeast,10,low,-137.73985932101596
+fire_steep,Northeast,10,medium,-104.71742209044814
+fire_steep,Northeast,10,heavy,-484.15988509782596
+fire_steep,Northeast,20,low,-107.12902856606942
+fire_steep,Northeast,20,medium,-65.21649423485705
+fire_steep,Northeast,20,heavy,-468.7333451745351
+fire_steep,Northwest,5,low,-144.34498856151606
+fire_steep,Northwest,5,medium,-83.68838348890019
+fire_steep,Northwest,5,heavy,-472.8142576405401
+fire_steep,Northwest,10,low,-123.50181629860563
+fire_steep,Northwest,10,medium,-67.61852973029707
+fire_steep,Northwest,10,heavy,-465.6338662620352
+fire_steep,Northwest,20,low,-100.17524591571099
+fire_steep,Northwest,20,medium,-53.52148420391751
+fire_steep,Northwest,20,heavy,-459.91431538221826
+fire_steep,South Central,5,low,-146.53032844125758
+fire_steep,South Central,5,medium,-110.14281714083033
+fire_steep,South Central,5,heavy,-471.99079488711993
+fire_steep,South Central,10,low,-123.8480907055152
+fire_steep,South Central,10,medium,-80.83181306310466
+fire_steep,South Central,10,heavy,-447.75880656716146
+fire_steep,South Central,20,low,-86.12676377299205
+fire_steep,South Central,20,medium,-43.9260036460319
+fire_steep,South Central,20,heavy,-418.65349078269196
+fire_steep,Southeast,5,low,-146.50993039524568
+fire_steep,Southeast,5,medium,-112.90683644469999
+fire_steep,Southeast,5,heavy,-471.7737131338901
+fire_steep,Southeast,10,low,-123.69837722226819
+fire_steep,Southeast,10,medium,-84.75401392192938
+fire_steep,Southeast,10,heavy,-442.733387170185
+fire_steep,Southeast,20,low,-88.30294065215004
+fire_steep,Southeast,20,medium,-47.753188607798464
+fire_steep,Southeast,20,heavy,-412.21190991752474
+fire_steep,Southwest,5,low,-139.99771276263934
+fire_steep,Southwest,5,medium,-79.73038871656249
+fire_steep,Southwest,5,heavy,-477.0642379036844
+fire_steep,Southwest,10,low,-120.4321337335786
+fire_steep,Southwest,10,medium,-65.83751354090249
+fire_steep,Southwest,10,heavy,-471.51725271230436
+fire_steep,Southwest,20,low,-92.9876531222635
+fire_steep,Southwest,20,medium,-50.77676356784085
+fire_steep,Southwest,20,heavy,-465.52624821386587
+mechanical_small_shrub,Central,5,low,-85.70189038173632
+mechanical_small_shrub,Central,5,medium,-140.5239413977808
+mechanical_small_shrub,Central,5,heavy,-145.90118043279014
+mechanical_small_shrub,Central,10,low,-76.66272024727604
+mechanical_small_shrub,Central,10,medium,-127.49786502321544
+mechanical_small_shrub,Central,10,heavy,-132.42530822426681
+mechanical_small_shrub,Central,20,low,-61.64769192010931
+mechanical_small_shrub,Central,20,medium,-111.64893998658098
+mechanical_small_shrub,Central,20,heavy,-118.92608979248794
+mechanical_small_shrub,East Central,5,low,-86.55992819002911
+mechanical_small_shrub,East Central,5,medium,-141.58693519274718
+mechanical_small_shrub,East Central,5,heavy,-150.938100073883
+mechanical_small_shrub,East Central,10,low,-79.33977791724791
+mechanical_small_shrub,East Central,10,medium,-132.9638064713345
+mechanical_small_shrub,East Central,10,heavy,-141.14780208449642
+mechanical_small_shrub,East Central,20,low,-67.25807393837667
+mechanical_small_shrub,East Central,20,medium,-120.21398250379907
+mechanical_small_shrub,East Central,20,heavy,-124.23967874501912
+mechanical_small_shrub,North Central,5,low,-92.76641589085301
+mechanical_small_shrub,North Central,5,medium,-154.4978892631492
+mechanical_small_shrub,North Central,5,heavy,-185.871441063674
+mechanical_small_shrub,North Central,10,low,-91.48359592703271
+mechanical_small_shrub,North Central,10,medium,-152.63498935712943
+mechanical_small_shrub,North Central,10,heavy,-183.6076001787265
+mechanical_small_shrub,North Central,20,low,-89.1792185550949
+mechanical_small_shrub,North Central,20,medium,-150.1163149444102
+mechanical_small_shrub,North Central,20,heavy,-181.09709328050576
+mechanical_small_shrub,Northeast,5,low,-77.31542901058631
+mechanical_small_shrub,Northeast,5,medium,-117.65981599278314
+mechanical_small_shrub,Northeast,5,heavy,-65.10635270867036
+mechanical_small_shrub,Northeast,10,low,-60.78807940228563
+mechanical_small_shrub,Northeast,10,medium,-90.16564217171782
+mechanical_small_shrub,Northeast,10,heavy,-39.709885097826046
+mechanical_small_shrub,Northeast,20,low,-30.177248647339106
+mechanical_small_shrub,Northeast,20,medium,-50.66471431612673
+mechanical_small_shrub,Northeast,20,heavy,-24.283345174535178
+mechanical_small_shrub,Northwest,5,low,-67.39320864278575
+mechanical_small_shrub,Northwest,5,medium,-69.13660357016988
+mechanical_small_shrub,Northwest,5,heavy,-28.364257640540092
+mechanical_small_shrub,Northwest,10,low,-46.55003637987532
+mechanical_small_shrub,Northwest,10,medium,-53.06674981156678
+mechanical_small_shrub,Northwest,10,heavy,-21.18386626203515
+mechanical_small_shrub,Northwest,20,low,-23.22346599698067
+mechanical_small_shrub,Northwest,20,medium,-38.96970428518721
+mechanical_small_shrub,Northwest,20,heavy,-15.46431538221823
+mechanical_small_shrub,South Central,5,low,-69.57854852252726
+mechanical_small_shrub,South Central,5,medium,-95.59103722210001
+mechanical_small_shrub,South Central,5,heavy,-27.540794887119866
+mechanical_small_shrub,South Central,10,low,-46.89631078678492
+mechanical_small_shrub,South Central,10,medium,-66.28003314437437
+mechanical_small_shrub,South Central,10,heavy,-3.3088065671612537
+mechanical_small_shrub,South Central,20,low,-9.174983854261763
+mechanical_small_shrub,South Central,20,medium,-29.374223727301587
+mechanical_small_shrub,South Central,20,heavy,25.79650921730817
+mechanical_small_shrub,Southeast,5,low,-69.5581504765154
+mechanical_small_shrub,Southeast,5,medium,-98.35505652596967
+mechanical_small_shrub,Southeast,5,heavy,-27.32371313389023
+mechanical_small_shrub,Southeast,10,low,-46.74659730353787
+mechanical_small_shrub,Southeast,10,medium,-70.20223400319907
+mechanical_small_shrub,Southeast,10,heavy,1.7166128298150358
+mechanical_small_shrub,Southeast,20,low,-11.351160733419757
+mechanical_small_shrub,Southeast,20,medium,-33.201408689068145
+mechanical_small_shrub,Southeast,20,heavy,32.23809008247545
+mechanical_small_shrub,Southwest,5,low,-63.0459328439091
+mechanical_small_shrub,Southwest,5,medium,-65.1786087978322
+mechanical_small_shrub,Southwest,5,heavy,-32.6142379036842
+mechanical_small_shrub,Southwest,10,low,-43.48035381484828
+mechanical_small_shrub,Southwest,10,medium,-51.285733622172195
+mechanical_small_shrub,Southwest,10,heavy,-27.067252712304306
+mechanical_small_shrub,Southwest,20,low,-16.03587320353321
+mechanical_small_shrub,Southwest,20,medium,-36.22498364911055
+mechanical_small_shrub,Southwest,20,heavy,-21.07624821386594

@@ -1,0 +1,221 @@
+.venv/Scripts/python.exe src/01_download/check_sources.py
+CHECK SOURCES: PASS (150 files, 15 sources)
+.venv/Scripts/python.exe src/02_clean/clean_tiger.py
+OK clean_tiger: 66 counties
+.venv/Scripts/python.exe src/02_clean/clean_nass.py
+OK clean_nass
+.venv/Scripts/python.exe src/02_clean/clean_nrcs_payment.py
+ practice                                                     scenario_name  cost_usd_per_unit  payment_usd_per_ac_regular  payment_share_of_cost_regular
+      314                                  Biological Control, High Density            2353.51                     1765.14                       0.750003
+      314                                   Biological Control, Low Density            1176.76                      882.57                       0.750000
+      314                              Chemical Control, Aerial Application              36.54                       27.40                       0.749863
+      314                              Chemical Control, Ground Application              37.14                       27.85                       0.749865
+      314                      Chemical Control, Individual Plant Treatment              46.49                       34.87                       0.750054
+      314                                  Manual Control, Hand Application              77.30                       57.98                       0.750065
+      314           Mechanical Control for Large Shrubs, Heavy Infestations             587.87                      443.13                       0.753789
+      314           Mechanical Control for Large Shrubs, Medium Infestation             458.61                      343.96                       0.750005
+      314            Mechanical Control for Small Shrubs, Heavy Infestation             143.42                      109.79                       0.765514
+      314           Mechanical Control for Small Shrubs, Medium Infestation             108.89                       81.67                       0.750023
+      314                Mechanical Control, Less Than or Equal to One Acre             549.64                      412.23                       0.750000
+      314 Mechanical and Chemical Control, Small Shrubs, Medium Infestation             139.45                      104.59                       0.750018
+      314                                                      Split Method             184.50                      138.37                       0.749973
+      338                                           Higher Complexity Piles             357.46                      268.09                       0.749986
+      338                       Level Terrain, Non-Volatile Herbaceous Fuel              46.03                       34.53                       0.750163
+      338                             Level Terrain, Volatile or Woody Fuel              60.89                       45.66                       0.749877
+      338                                            Lower Complexity Piles             123.64                       92.73                       0.750000
+      338                                    Steep Terrain, Herbaceous Fuel              92.40                       69.30                       0.750000
+      338                             Steep Terrain, Volatile or Woody Fuel             105.89                       79.41                       0.749929
+      338                                                        Understory              51.64                       38.73                       0.750000
+OK clean_nrcs_payment: 20 scenarios
+.venv/Scripts/python.exe src/02_clean/clean_deflator.py
+OK clean_deflator: 1979–2025, base 2025
+.venv/Scripts/python.exe src/02_clean/clean_nrcs_fa.py
+geography levels: ['National', 'State', 'County']
+                            eqip314_flag  eqip338_flag
+from_total_row_real_approx            12             3
+ok                                    45            51
+suppressed_year                        9            12
+OK clean_nrcs_fa: 66 counties; total 314+338 practices = 496
+.venv/Scripts/python.exe src/02_clean/clean_wlfw.py
+OK clean_wlfw: 66 counties
+.venv/Scripts/python.exe src/02_clean/clean_regions.py
+SDSU-region vs NASS ASD mismatches (east + South Central): 0 []
+OK clean_regions: west_river=22 gpgi=22
+.venv/Scripts/python.exe src/02_clean/clean_landfire_bps.py
+OK clean_landfire_bps: {0: 242885186, 1: 17167404, 2: 24220975, 255: 34403}
+.venv/Scripts/python.exe src/02_clean/clean_rap_nlcd_zonal.py
+NLCD classes (sampled): [11, 21, 22, 23, 24, 31, 41, 42, 43, 52, 71, 81, 82, 90, 95]
+rows 1024/13796  10s
+rows 2048/13796  20s
+rows 3072/13796  30s
+rows 4096/13796  40s
+rows 5120/13796  50s
+rows 6144/13796  61s
+rows 7168/13796  72s
+rows 8192/13796  83s
+rows 9216/13796  94s
+rows 10240/13796  105s
+rows 11264/13796  114s
+rows 12288/13796  121s
+rows 13312/13796  126s
+rows 13796/13796  128s
+OK clean_rap_nlcd_zonal: 159309 histogram rows in 128s
+.venv/Scripts/python.exe src/02_clean/build_panel.py
+OK build_panel: 66 rows x 124 cols; EQIP 314+338 count NA in 16 counties; rent fallback 2
+.venv/Scripts/python.exe src/02_clean/write_codebook.py
+ok CODEBOOK 124 columns
+.venv/Scripts/python.exe src/03_analysis/accounting_identities.py
+{'PASS': 26, 'NOT_CHECKABLE': 3}
+Empty DataFrame
+Columns: [identity, rule, county_sum, state_total, suppressed, status]
+Index: []
+OK accounting_identities
+.venv/Scripts/python.exe src/03_analysis/partA_spatial.py
+                                 variant  n  tree_ac_1990  tree_ac_2022  n_increase  mean_change_pp  ci_low  ci_high  wilcoxon_p  moran_I  moran_p  mannwhitney_p
+   NLCD forest (41–43) removed from mask 66   257060.8308   259874.9884          48          0.3644  0.1200   0.6212      0.0004   0.4462    0.001         0.0126
+main mask, Black Hills counties excluded 63   276202.7575   396142.5983          46          0.8792  0.4914   1.2978      0.0000   0.4999    0.001         0.1706
+         mask  tree_ac_2022  level_pct_diff  change_pct_diff
+     all_land 966028.777142       31.190802       -26.353012
+         main 901995.570635       22.494821        -6.451161
+     main_bps 318361.411803      -56.765171       -67.037815
+ main_bps_rip 263110.686632      -64.268454       -73.562435
+main_noforest 259874.988443      -64.707875       -98.533722
+   nlcd_52_71 194132.452946      -73.635990      -108.125574
+hypothesis   statistic  p_value    effect    ci_low  ci_high
+      H-A1 1832.000000 0.000002  0.956870  0.566356 1.378046
+      H-A2    0.436441 0.001000  0.436441       NaN      NaN
+      H-A3  425.000000 0.426183 -0.110880 -0.715194 0.393791
+ year  n  n_suppressed_or_absent  spearman_rho  p_value
+ 2017 54                      12      0.528693 0.000040
+ 2022 43                      23      0.609333 0.000014
+OK partA_spatial
+.venv/Scripts/python.exe src/03_analysis/partB_budget.py
+sdsu_region                   Central  East Central  North Central  Northeast  Northwest  South Central  Southeast  Southwest
+cost_set   infestation eqip                                                                                                  
+fire       heavy       False   -577.0        -586.0         -628.0     -484.0     -466.0         -448.0     -443.0     -472.0
+                       True    -134.0        -142.0         -185.0      -41.0      -23.0           -5.0        0.0      -28.0
+           low         False    -81.0         -84.0          -96.0      -65.0      -51.0          -51.0      -51.0      -48.0
+                       True     -35.0         -38.0          -50.0      -19.0       -5.0           -6.0       -5.0       -2.0
+           medium      False    -69.0         -75.0          -95.0      -32.0        5.0           -8.0      -12.0        7.0
+                       True     -24.0         -29.0          -49.0       14.0       51.0           37.0       34.0       52.0
+mechanical heavy       False   -577.0        -586.0         -628.0     -484.0     -466.0         -448.0     -443.0     -472.0
+                       True    -134.0        -142.0         -185.0      -41.0      -23.0           -5.0        0.0      -28.0
+           low         False   -107.0        -110.0         -122.0      -92.0      -77.0          -78.0      -78.0      -74.0
+                       True     -49.0         -52.0          -64.0      -34.0      -19.0          -20.0      -20.0      -16.0
+           medium      False   -477.0        -483.0         -502.0     -440.0     -403.0         -416.0     -420.0     -401.0
+                       True    -133.0        -139.0         -158.0      -96.0      -59.0          -72.0      -76.0      -57.0
+hypothesis                                                                              variant                                   statistic                                                                                                          decision
+      H-B1                                   mechanical (314), medium infestation, without EQIP       P(NPV>0) 0.000–0.000 across 8 regions                                                             Fail to reject H0 in every region (all draws NPV ≤ 0)
+      H-B1                                      mechanical (314), medium infestation, with EQIP       P(NPV>0) 0.000–0.190 across 8 regions                                                     Fail to reject H0 in every region (not evidence of no effect)
+      H-B2                                                       mechanical (314), without EQIP                       P(diff>0) 1.000–1.000                                                                                       Reject H0 in 8 of 8 regions
+      H-B2                                                          mechanical (314), with EQIP                       P(diff>0) 0.414–1.000                                                                                       Reject H0 in 3 of 8 regions
+      H-B3                                                                     mechanical (314) 1 of 24 region × infestation scenarios flip Reject H0 at central values — knife-edge (flip within rounding); not robust (Monte Carlo flip probability ≤ 0.46)
+      H-B1 exploratory: prescribed fire (338; heavy uses 314), medium infestation, without EQIP       P(NPV>0) 0.000–0.400 across 8 regions                                                     Fail to reject H0 in every region (not evidence of no effect)
+      H-B1    exploratory: prescribed fire (338; heavy uses 314), medium infestation, with EQIP       P(NPV>0) 0.000–0.831 across 8 regions                                                     Fail to reject H0 in every region (not evidence of no effect)
+      H-B2                     exploratory: prescribed fire (338; heavy uses 314), without EQIP                       P(diff>0) 1.000–1.000                                                                                       Reject H0 in 8 of 8 regions
+      H-B2                        exploratory: prescribed fire (338; heavy uses 314), with EQIP                       P(diff>0) 0.505–1.000                                                                                       Reject H0 in 3 of 8 regions
+      H-B3                                   exploratory: prescribed fire (338; heavy uses 314) 4 of 24 region × infestation scenarios flip                                     Reject H0 at central values; not robust (Monte Carlo flip probability ≤ 0.51)
+Gregory mechanical medium no-EQIP NPV (script) = -350.4570
+OK partB_budget
+"C:/Program Files/R/R-4.5.3/bin/Rscript.exe" src/03_analysis/partB_check.R
+OK partB_check.R: npv_hand = -350.456959, npv_script = -350.456959, abs diff = 1.137e-13
+.venv/Scripts/python.exe src/04_models/partC_ppml.py
+                        term     coef     se      p     irr
+                       const -15.1686 5.8987 0.0101  0.0000
+       tree_chg_pp_1990_2012   1.0248 0.2679 0.0001  2.7866
+         tree_share_pct_1990  -0.1243 0.0606 0.0401  0.8831
+            log_rangeland_ac   0.1901 0.4433 0.6680  1.2094
+cattle_per_rangeland_ac_2017   2.4201 1.5363 0.1152 11.2472
+                  west_river  -1.2308 0.7554 0.1032  0.2921
+                        gpgi   1.8208 0.5477 0.0009  6.1768
+hypothesis                          variant                                                    statistic  p_value  decision
+      H-C1           main model (with GPGI) z = 3.825; permutation p = 0.012 (more conservative, n = 50) 0.000131 Reject H0
+      H-C2 corr(GPGI, encroachment) = 0.093                                                    z = 3.324 0.000443 Reject H0
+      H-C1   robustness: model without GPGI                                                    z = 3.342 0.000832 Reject H0
+N=50; dropped 16; corr(GPGI,enc)=0.093; resid Moran I=0.119 p=0.077; placebo p=0.012
+OK partC_ppml.py
+"C:/Program Files/R/R-4.5.3/bin/Rscript.exe" src/04_models/partC_ppml.R
+OK partC_ppml.R: beta_enc = 1.024809  se = 0.2679427 
+.venv/Scripts/python.exe src/04_models/partC_compare.py
+                        term  coef_python  se_python     coef_r     se_r  abs_diff_coef  abs_diff_se  pass
+                       const   -15.168580   5.898729 -15.168580 5.898726   2.074785e-11 3.892159e-06  True
+       tree_chg_pp_1990_2012     1.024809   0.267944   1.024809 0.267943   1.593303e-11 1.064019e-06  True
+         tree_share_pct_1990    -0.124294   0.060553  -0.124294 0.060553   2.719394e-12 1.612536e-07  True
+            log_rangeland_ac     0.190135   0.443283   0.190135 0.443282   6.272871e-12 4.120687e-07  True
+cattle_per_rangeland_ac_2017     2.420120   1.536300   2.420120 1.536290   2.888378e-10 1.069516e-05  True
+                  west_river    -1.230805   0.755418  -1.230805 0.755414   7.790790e-11 3.883103e-06  True
+                        gpgi     1.820808   0.547706   1.820808 0.547705   2.001599e-11 1.376244e-06  True
+OK partC_compare: all terms pass
+.venv/Scripts/python.exe src/04_models/partD_adoption.py
+                                                                check  n         min         max status suppressed
+                                   share of cattle ops in [0,1], 2017 66    0.173077    0.523364   PASS        NaN
+                                   share of cattle ops in [0,1], 2022 66    0.142857    0.536036   PASS        NaN
+county sum of rotational/MIG ops = state total minus suppressed, 2017 66 4449.000000 4449.000000   PASS       none
+county sum of rotational/MIG ops = state total minus suppressed, 2022 66 3676.000000 3676.000000   PASS       none
+                                 model  n      ame      se        z       p   ci_low  ci_high
+                             H-D1 main 40 -0.00218 0.01047 -0.20816 0.83511 -0.02270  0.01834
+       appendix: all farms denominator 40  0.00216 0.00596  0.36311 0.71652 -0.00952  0.01385
+appendix: log cattle inventory control 66  0.00165 0.00866  0.19004 0.84928 -0.01532  0.01862
+hypothesis  n  statistic  p_value                                     effect                                           decision
+      H-D1 40 z = -0.208 0.835107 AME = -0.00218 per pp of pre-period change Fail to reject H0 (not evidence of no association)
+      H-D2 49  t = 0.045 0.964384         coef = 0.00076 share points per pp Fail to reject H0 (not evidence of no association)
+H-D1 dropped 26 counties (beef cows withheld)
+OK partD_adoption
+.venv/Scripts/python.exe src/06_report/assemble_hypotheses.py
+OK assemble_hypotheses: 18 rows covering 10 hypotheses
+.venv/Scripts/python.exe src/05_figures/maps.py
+OK maps: 5 figures
+.venv/Scripts/python.exe src/05_figures/fig0_overview.py
+OK figure fig0_hypotheses_overview
+.venv/Scripts/python.exe src/05_figures/figs_partA.py
+OK figure figA1_validation
+OK figure figA2_east_west
+.venv/Scripts/python.exe src/05_figures/figs_partB.py
+OK figure figB1_npv_distributions
+OK figure figB2_gregory_breakeven
+OK figure figB3_low_vs_heavy
+"C:/Program Files/R/R-4.5.3/bin/Rscript.exe" src/05_figures/figs_partC.R
+OK figure figC1_specifications 
+OK figure figC2_permutation 
+OK figure figC3_scatter 
+"C:/Program Files/R/R-4.5.3/bin/Rscript.exe" src/05_figures/figs_partD.R
+OK figure figD1_adoption 
+.venv/Scripts/python.exe src/06_report/build_report.py
+OK build_report: 371 number tokens in report.md, all traced; audit rows 362
+.venv/Scripts/python.exe src/06_report/url_recheck.py
+URL RECHECK: PASS (23/23)
+.venv/Scripts/python.exe src/06_report/scorecard.py
+V1  benchmark            FAIL      change 1990–2022 -6.5% (PASS); 2022 level +22.5% (FAIL — explained in docs/decisions.md D-018)
+V2  accounting           PASS      9 equality identities hold; 16 inequality checks (suppressed counties) hold; 1 area check holds; 3 not checkable (state total suppressed); failures: 0
+V3  dual implementation  PASS      Python vs R: max |Δcoef| 2.9e-10, max |ΔSE| 1.1e-05; Gregory NPV Python -350.46 vs R -350.46
+V4  permutation          PASS      Part C permutation p = 0.012; Moran's I = 0.436, permutation p = 0.001
+V5  clean room           FAIL      not yet run
+V6  traceability         PASS      numbers_audit: 371 number tokens; uncovered 0 []; cell mismatches 0 []
+V7  references           PASS      23/23 references verified (reachable now, archived copy, or Crossref-verified DOI)
+V8  triangulation        REPORTED  ρ = 0.53 (2017, n = 54); ρ = 0.61 (2022, n = 43)
+
+~\woody-encroachment-sd\.venv\Lib\site-packages\statsmodels\discrete\discrete_model.py:3709: RuntimeWarning: divide by zero encountered in log
+  llf = coeff + size * np.log(prob) + endog * np.log(1 - prob)
+~\woody-encroachment-sd\.venv\Lib\site-packages\statsmodels\discrete\discrete_model.py:3709: RuntimeWarning: invalid value encountered in multiply
+  llf = coeff + size * np.log(prob) + endog * np.log(1 - prob)
+~\woody-encroachment-sd\.venv\Lib\site-packages\libpysal\weights\contiguity.py:354: UserWarning: The weights matrix is not fully connected: 
+ There are 2 disconnected components.
+  W.__init__(self, neighbors, ids=ids, **kw)
+Warning message:
+To compile a LaTeX document with this table, the following commands must be placed in the document preamble:
+
+\usepackage{tabularray}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{codehigh}
+\usepackage[normalem]{ulem}
+\UseTblrLibrary{booktabs}
+\UseTblrLibrary{siunitx}
+\newcommand{\tinytableTabularrayUnderline}[1]{\underline{#1}}
+\newcommand{\tinytableTabularrayStrikeout}[1]{\sout{#1}}
+\NewTableCommand{\tinytableDefineColor}[3]{\definecolor{#1}{#2}{#3}}
+
+To disable `siunitx` and prevent `modelsummary` from wrapping numeric entries in `\num{}`, call:
+
+options("modelsummary_format_numeric_latex" = "plain")
+ This warning appears once per session. 

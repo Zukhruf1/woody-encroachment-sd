@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+title: "Woody plant encroachment in South Dakota: county-level costs, the economics of control, and where conservation dollars go"
+type: software
+authors:
+  - family-names: Aslam
+    given-names: Zukhruf
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+keywords:
+  - woody plant encroachment
+  - eastern redcedar
+  - rangeland
+  - partial budget
+  - EQIP
+  - PPML
+  - South Dakota
