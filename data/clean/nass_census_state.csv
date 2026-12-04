@@ -1,0 +1,3 @@
+fips,year,avg_farm_size_ac,beef_cow_ops,beef_cows_head,cattle_head,cattle_ops,farm_ops,land_in_farms_ac,pastureland_all_ac,perm_pasture_range_ac,producer_age_avg_yr,rotgraze_ops,woodland_pastured_ac,avg_farm_size_ac_flag,beef_cow_ops_flag,beef_cows_head_flag,cattle_head_flag,cattle_ops_flag,farm_ops_flag,land_in_farms_ac_flag,pastureland_all_ac_flag,perm_pasture_range_ac_flag,producer_age_avg_yr_flag,rotgraze_ops_flag,woodland_pastured_ac_flag
+46,2017,1443.0,12613.0,1799801.0,3988183.0,13928.0,29968.0,43243742.0,22669877.0,21997620.0,56.2,4449.0,176656.0,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok
+46,2022,1495.0,10249.0,1538320.0,3478908.0,11304.0,28299.0,42304601.0,22951681.0,22254830.0,57.2,3676.0,209468.0,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok

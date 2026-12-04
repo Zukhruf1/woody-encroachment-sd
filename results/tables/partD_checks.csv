@@ -1,0 +1,5 @@
+check,n,min,max,status,suppressed
+"share of cattle ops in [0,1], 2017",66,0.17307692307692307,0.5233644859813084,PASS,
+"share of cattle ops in [0,1], 2022",66,0.14285714285714285,0.536036036036036,PASS,
+"county sum of rotational/MIG ops = state total minus suppressed, 2017",66,4449.0,4449.0,PASS,none
+"county sum of rotational/MIG ops = state total minus suppressed, 2022",66,3676.0,3676.0,PASS,none

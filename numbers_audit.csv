@@ -1,0 +1,363 @@
+doc,number,context,type,script,table_file,row_key_col,row_key,column,format,rendered_from_cell,reason
+report/report.md,40%,40%,literal,src/06_report/build_report.py,,,,,,,figure width in rendered report
+report/report.md,90%,90%,literal,src/06_report/build_report.py,,,,,,,figure width in rendered report (charts)
+report/report.md,2026,November 2026,literal,src/06_report/build_report.py,,,,,,,date of this draft
+report/report.md,"209,671","209,671",literal,src/06_report/build_report.py,,,,,,,WLFW SD report headline (read from data/raw/wlfw/wlfw_sd_index.html)
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,314,314,literal,src/06_report/build_report.py,,,,,,,NRCS practice code
+report/report.md,338,338,literal,src/06_report/build_report.py,,,,,,,NRCS practice code
+report/report.md,3,3,literal,src/06_report/build_report.py,,,,,,,RAP product version
+report/report.md,30,30,literal,src/06_report/build_report.py,,,,,,,RAP/NLCD pixel size in metres
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2012,2012,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2017,2017,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2025,2025,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2021,2021,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,66,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,n_counties,value,",.0f",66,
+report/report.md,2023,2023,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,52,52,literal,src/06_report/build_report.py,,,,,,,NLCD class code
+report/report.md,71,71,literal,src/06_report/build_report.py,,,,,,,NLCD class code
+report/report.md,2021,2021,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,"-15,595",,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,nlcd_52_71,tree_chg_ac_1990_2022,",.0f","-15,595",
+report/report.md,"31,054,250",,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,rangeland_ac_total,value,",.0f","31,054,250",
+report/report.md,56%,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,bh_tree_share_2022_pct,value,.0f,56,
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,33%,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,bh_gain_share_pct,value,.0f,33,
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,0.769,,result,src/06_report/build_report.py,results/tables/partA_validation_county.csv,mask,main_bps,pearson_level,.3f,0.769,
+report/report.md,0.998,,result,src/06_report/build_report.py,results/tables/partA_validation_county.csv,mask,main,pearson_level,.3f,0.998,
+report/report.md,012,D-012,literal,src/06_report/build_report.py,,,,,,,decision-log entry id
+report/report.md,018,D-018,literal,src/06_report/build_report.py,,,,,,,decision-log entry id
+report/report.md,2023,2023,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2014,2014,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2023,2023,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,16,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,eqip_n_suppressed_counties,value,",.0f",16,
+report/report.md,2024,2024,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2017,2017,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,26,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,beef_2022_suppressed,value,",.0f",26,
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2025,2025,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,9,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,m3_equality,value,",.0f",9,
+report/report.md,16,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,m3_inequality,value,",.0f",16,
+report/report.md,3,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,m3_not_checkable,value,",.0f",3,
+report/report.md,0,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,m3_fail,value,",.0f",0,
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,95%,95%,literal,src/06_report/build_report.py,,,,,,,confidence level
+report/report.md,999,999,literal,src/06_report/build_report.py,,,,,,,number of permutations (pre-registered)
+report/report.md,0.05,0.05,literal,src/06_report/build_report.py,,,,,,,pre-registered significance level
+report/report.md,20,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,horizon_yr,central,.0f,20,
+report/report.md,10,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,horizon_yr,lo,.0f,10,
+report/report.md,5%,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,discount_rate,central,.0%,5%,
+report/report.md,3%,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,discount_rate,lo,.0%,3%,
+report/report.md,7%,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,discount_rate,hi,.0%,7%,
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,25%,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,harvest_efficiency,central,.0%,25%,
+report/report.md,780,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,lb_per_aum,central,.0f,780,
+report/report.md,2025,2025,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,$36.50,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,aum_price_usd_2025,central,.2f,36.50,
+report/report.md,10,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,retreatment_interval_yr,central,.0f,10,
+report/report.md,314,314,literal,src/06_report/build_report.py,,,,,,,NRCS practice code
+report/report.md,338,338,literal,src/06_report/build_report.py,,,,,,,NRCS practice code
+report/report.md,6,6,literal,src/06_report/build_report.py,,,,,,,tree height in feet from Weir & Engle NREM-5053; Crockford et al. 2017
+report/report.md,042,D-042,literal,src/06_report/build_report.py,,,,,,,decision-log entry id
+report/report.md,10%,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,encroached_threshold_pct,central,.0f,10,
+report/report.md,"10,000","10,000",literal,src/06_report/build_report.py,,,,,,,"number of Monte Carlo draws (pre-registered: at least 10,000)"
+report/report.md,25%,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,harvest_efficiency,lo,.0%,25%,
+report/report.md,30%,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,harvest_efficiency,hi,.0%,30%,
+report/report.md,2016,2016,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2025,2025,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,314,314,literal,src/06_report/build_report.py,,,,,,,NRCS practice code
+report/report.md,338,338,literal,src/06_report/build_report.py,,,,,,,NRCS practice code
+report/report.md,2014,2014,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2023,2023,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2012,2012,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2017,2017,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,50,,result,src/06_report/build_report.py,results/tables/partC_sample_summary.csv,n,50,n,.0f,50,
+report/report.md,14,,result,src/06_report/build_report.py,results/tables/partC_sample_summary.csv,n,50,n_nonzero,.0f,14,
+report/report.md,"1,000","1,000",literal,src/06_report/build_report.py,,,,,,,number of permutations (study design)
+report/report.md,2.9,,result,src/06_report/build_report.py,results/tables/partC_dual_implementation.csv,term,cattle_per_rangeland_ac_2017,abs_diff_coef,.1e,2.9e-10,
+report/report.md,10,,result,src/06_report/build_report.py,results/tables/partC_dual_implementation.csv,term,cattle_per_rangeland_ac_2017,abs_diff_coef,.1e,2.9e-10,
+report/report.md,1.1,,result,src/06_report/build_report.py,results/tables/partC_dual_implementation.csv,term,cattle_per_rangeland_ac_2017,abs_diff_se,.1e,1.1e-05,
+report/report.md,05,,result,src/06_report/build_report.py,results/tables/partC_dual_implementation.csv,term,cattle_per_rangeland_ac_2017,abs_diff_se,.1e,1.1e-05,
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2017,2017,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,1,Figure 1,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,"722,452",,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,main,tree_ac_1990,",.0f","722,452",
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,"901,996",,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,main,tree_ac_2022,",.0f","901,996",
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2.33%,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,share_tree_1990_state_pct,value,.2f,2.33,
+report/report.md,2.90%,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,share_tree_2022_state_pct,value,.2f,2.90,
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,"179,544",,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,main,tree_chg_ac_1990_2022,",.0f","179,544",
+report/report.md,-6.5%,,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,main,change_pct_diff,.1f,-6.5,
+report/report.md,"191,925",,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,main,wlfw_chg_ac_1990_2022,",.0f","191,925",
+report/report.md,10%,10%,literal,src/06_report/build_report.py,,,,,,,pre-set validation tolerance
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,22.5%,,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,main,level_pct_diff,.1f,22.5,
+report/report.md,"736,354",,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,main,wlfw_tree_ac_2022,",.0f","736,354",
+report/report.md,"25,414,831",,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,main,wlfw_analysis_ac,",.0f","25,414,831",
+report/report.md,"31,054,250",,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,main,area_ac,",.0f","31,054,250",
+report/report.md,0.998,,result,src/06_report/build_report.py,results/tables/partA_validation_county.csv,mask,main,pearson_level,.3f,0.998,
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,0.957,,result,src/06_report/build_report.py,results/tables/partA_validation_county.csv,mask,main,pearson_change,.3f,0.957,
+report/report.md,0.968,,result,src/06_report/build_report.py,results/tables/partA_validation_county.csv,mask,main,spearman_level,.3f,0.968,
+report/report.md,39%,,result,src/06_report/build_report.py,results/tables/partA_validation_county.csv,mask,main,median_abs_pct_err_level,.0f,39,
+report/report.md,2,Figure 2,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,49,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,n_increase,value,",.0f",49,
+report/report.md,66,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,n_counties,value,",.0f",66,
+report/report.md,0.96,,result,src/06_report/build_report.py,results/tables/partA_tests.csv,hypothesis,H-A1,effect,.2f,0.96,
+report/report.md,95%,95%,literal,src/06_report/build_report.py,,,,,,,confidence level
+report/report.md,0.57,,result,src/06_report/build_report.py,results/tables/partA_tests.csv,hypothesis,H-A1,ci_low,.2f,0.57,
+report/report.md,1.38,,result,src/06_report/build_report.py,results/tables/partA_tests.csv,hypothesis,H-A1,ci_high,.2f,1.38,
+report/report.md,1.7,,result,src/06_report/build_report.py,results/tables/partA_tests.csv,hypothesis,H-A1,p_value,.2g,1.7e-06,
+report/report.md,06,,result,src/06_report/build_report.py,results/tables/partA_tests.csv,hypothesis,H-A1,p_value,.2g,1.7e-06,
+report/report.md,0.436,,result,src/06_report/build_report.py,results/tables/partA_tests.csv,hypothesis,H-A2,statistic,.3f,0.436,
+report/report.md,0.001,,result,src/06_report/build_report.py,results/tables/partA_tests.csv,hypothesis,H-A2,p_value,.3f,0.001,
+report/report.md,6,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,lisa_hh,value,",.0f",6,
+report/report.md,12,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,lisa_ll,value,",.0f",12,
+report/report.md,1,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,lisa_lh,value,",.0f",1,
+report/report.md,3,Figure 3,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,4,Figure 4,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,0.426,,result,src/06_report/build_report.py,results/tables/partA_tests.csv,hypothesis,H-A3,p_value,.3f,0.426,
+report/report.md,-0.11,,result,src/06_report/build_report.py,results/tables/partA_tests.csv,hypothesis,H-A3,effect,.2f,-0.11,
+report/report.md,95%,95%,literal,src/06_report/build_report.py,,,,,,,confidence level
+report/report.md,-0.72,,result,src/06_report/build_report.py,results/tables/partA_tests.csv,hypothesis,H-A3,ci_low,.2f,-0.72,
+report/report.md,0.39,,result,src/06_report/build_report.py,results/tables/partA_tests.csv,hypothesis,H-A3,ci_high,.2f,0.39,
+report/report.md,5,Figure 5,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,46,,result,src/06_report/build_report.py,results/tables/partA_sensitivity.csv,variant,"main mask, Black Hills counties excluded",n_increase,.0f,46,
+report/report.md,63,,result,src/06_report/build_report.py,results/tables/partA_sensitivity.csv,variant,"main mask, Black Hills counties excluded",n,.0f,63,
+report/report.md,0.88,,result,src/06_report/build_report.py,results/tables/partA_sensitivity.csv,variant,"main mask, Black Hills counties excluded",mean_change_pp,.2f,0.88,
+report/report.md,6.5,,result,src/06_report/build_report.py,results/tables/partA_sensitivity.csv,variant,"main mask, Black Hills counties excluded",wilcoxon_p,.2g,6.5e-06,
+report/report.md,06,,result,src/06_report/build_report.py,results/tables/partA_sensitivity.csv,variant,"main mask, Black Hills counties excluded",wilcoxon_p,.2g,6.5e-06,
+report/report.md,0.50,,result,src/06_report/build_report.py,results/tables/partA_sensitivity.csv,variant,"main mask, Black Hills counties excluded",moran_I,.2f,0.50,
+report/report.md,0.36,,result,src/06_report/build_report.py,results/tables/partA_sensitivity.csv,variant,NLCD forest (41–43) removed from mask,mean_change_pp,.2f,0.36,
+report/report.md,0.00037,,result,src/06_report/build_report.py,results/tables/partA_sensitivity.csv,variant,NLCD forest (41–43) removed from mask,wilcoxon_p,.2g,0.00037,
+report/report.md,0.013,,result,src/06_report/build_report.py,results/tables/partA_sensitivity.csv,variant,NLCD forest (41–43) removed from mask,mannwhitney_p,.3f,0.013,
+report/report.md,"37,295",,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,wlfw_top4,value,s,"Lawrence (37,295 t); Gregory (31,219 t); Custer (29,765 t); Pennington (25,898 t)",
+report/report.md,"31,219",,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,wlfw_top4,value,s,"Lawrence (37,295 t); Gregory (31,219 t); Custer (29,765 t); Pennington (25,898 t)",
+report/report.md,"29,765",,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,wlfw_top4,value,s,"Lawrence (37,295 t); Gregory (31,219 t); Custer (29,765 t); Pennington (25,898 t)",
+report/report.md,"25,898",,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,wlfw_top4,value,s,"Lawrence (37,295 t); Gregory (31,219 t); Custer (29,765 t); Pennington (25,898 t)",
+report/report.md,44%,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,bh_wlfw_loss_share_pct,value,.0f,44,
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,6,Figure 6,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,0.53,,result,src/06_report/build_report.py,results/tables/partA_triangulation.csv,year,2017,spearman_rho,.2f,0.53,
+report/report.md,2017,2017,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,54,,result,src/06_report/build_report.py,results/tables/partA_triangulation.csv,year,2017,n,.0f,54,
+report/report.md,0.61,,result,src/06_report/build_report.py,results/tables/partA_triangulation.csv,year,2022,spearman_rho,.2f,0.61,
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,43,,result,src/06_report/build_report.py,results/tables/partA_triangulation.csv,year,2022,n,.0f,43,
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,20,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,horizon_yr,central,.0f,20,
+report/report.md,-$420,,result,src/06_report/build_report.py,results/tables/partB_npv_central.csv,cost_set+sdsu_region+infestation+eqip+horizon,mechanical|Southeast|medium|False|20,npv_usd_per_ac,",.0f",-420,
+report/report.md,-$76,,result,src/06_report/build_report.py,results/tables/partB_npv_central.csv,cost_set+sdsu_region+infestation+eqip+horizon,mechanical|Southeast|medium|True|20,npv_usd_per_ac,",.0f",-76,
+report/report.md,$36.50,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,aum_price_usd_2025,central,.2f,36.50,
+report/report.md,0.19,,result,src/06_report/build_report.py,results/tables/partB_mc_npv.csv,cost_set+sdsu_region+infestation+eqip,mechanical|Southwest|medium|True,p_npv_gt0,.2f,0.19,
+report/report.md,7,Figure 7,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,0.06,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,hb1_mechanical_low_noeqip_pmax,value,.2f,0.06,
+report/report.md,0.23,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,hb1_mechanical_low_eqip_pmax,value,.2f,0.23,
+report/report.md,0.00,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,hb1_mechanical_heavy_noeqip_pmax,value,.2f,0.00,
+report/report.md,0.46,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,hb1_mechanical_heavy_eqip_pmax,value,.2f,0.46,
+report/report.md,$376,,result,src/06_report/build_report.py,results/tables/partB_mc_lowvsheavy.csv,cost_set+sdsu_region+eqip,mechanical|Southeast|False,mean_diff_low_minus_heavy,",.0f",376,
+report/report.md,8,Figure 8,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,-$442.73,,result,src/06_report/build_report.py,results/tables/partB_npv_central.csv,cost_set+sdsu_region+infestation+eqip+horizon,mechanical|Southeast|heavy|False|20,npv_usd_per_ac,",.2f",-442.73,
+report/report.md,$0.40,,result,src/06_report/build_report.py,results/tables/partB_npv_central.csv,cost_set+sdsu_region+infestation+eqip+horizon,mechanical|Southeast|heavy|True|20,npv_usd_per_ac,",.2f",0.40,
+report/report.md,20,,result,src/06_report/build_report.py,results/tables/partB_npv_central.csv,cost_set+sdsu_region+infestation+eqip+horizon,mechanical|Southeast|heavy|True|20,break_even_year,.0f,20,
+report/report.md,0.46,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,mech_flip_prob_se_heavy,value,.2f,0.46,
+report/report.md,2,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,fire_pos_noeqip,value,",.0f",2,
+report/report.md,16,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,fire_scenarios_lowmed,value,",.0f",16,
+report/report.md,4,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,fire_flips,value,",.0f",4,
+report/report.md,0.51,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,fire_flip_prob_max,value,.2f,0.51,
+report/report.md,6,6,literal,src/06_report/build_report.py,,,,,,,tree height in feet from Weir & Engle NREM-5053; Crockford et al. 2017
+report/report.md,10,Figure 10,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,$108,,result,src/06_report/build_report.py,results/tables/partB_tornado.csv,parameter,Retreatment interval 5 vs 15 yr,swing,",.0f",108,
+report/report.md,$106,,result,src/06_report/build_report.py,results/tables/partB_tornado.csv,parameter,Lost production per canopy acre (county P10–P90),swing,",.0f",106,
+report/report.md,25%,25%,literal,src/06_report/build_report.py,,,,,,,assumed treatment-cost range for the tornado chart (no cited range)
+report/report.md,1,,result,src/06_report/build_report.py,results/tables/partB_hand_check.csv,county,Gregory,abs_diff,.0e,1e-13,
+report/report.md,13,,result,src/06_report/build_report.py,results/tables/partB_hand_check.csv,county,Gregory,abs_diff,.0e,1e-13,
+report/report.md,9,Figure 9,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,14,,result,src/06_report/build_report.py,results/tables/partC_sample_summary.csv,n,50,n_nonzero,.0f,14,
+report/report.md,50,,result,src/06_report/build_report.py,results/tables/partC_sample_summary.csv,n,50,n,.0f,50,
+report/report.md,314,314,literal,src/06_report/build_report.py,,,,,,,NRCS practice code
+report/report.md,338,338,literal,src/06_report/build_report.py,,,,,,,NRCS practice code
+report/report.md,2014,2014,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2023,2023,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,56%,,result,src/06_report/build_report.py,results/tables/partC_sample_summary.csv,n,50,top2_share,.0%,56%,
+report/report.md,13,Figure 13,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2012,2012,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2.79,,result,src/06_report/build_report.py,results/tables/partC_main_python.csv,term,tree_chg_pp_1990_2012,irr,.2f,2.79,
+report/report.md,95%,95%,literal,src/06_report/build_report.py,,,,,,,confidence level
+report/report.md,1.65,,result,src/06_report/build_report.py,results/tables/partC_main_python.csv,term,tree_chg_pp_1990_2012,irr_ci_low,.2f,1.65,
+report/report.md,4.71,,result,src/06_report/build_report.py,results/tables/partC_main_python.csv,term,tree_chg_pp_1990_2012,irr_ci_high,.2f,4.71,
+report/report.md,0.00013,,result,src/06_report/build_report.py,results/tables/partC_main_python.csv,term,tree_chg_pp_1990_2012,p,.2g,0.00013,
+report/report.md,0.012,,result,src/06_report/build_report.py,results/tables/partC_placebo.csv,n_perm,1000,p_perm_two_sided,.3f,0.012,
+report/report.md,12,Figure 12,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,50,,result,src/06_report/build_report.py,results/tables/partC_sample_summary.csv,n,50,n,.0f,50,
+report/report.md,5%,5%,literal,src/06_report/build_report.py,,,,,,,pre-registered significance level
+report/report.md,0.072,,result,src/06_report/build_report.py,results/tables/partC_appendix.csv,model+term,"PPML main, HC3 robust SE|tree_chg_pp_1990_2012",p,.3f,0.072,
+report/report.md,0.033,,result,src/06_report/build_report.py,results/tables/partC_appendix.csv,model+term,PPML drop Gregory|tree_chg_pp_1990_2012,p,.3f,0.033,
+report/report.md,0.004,,result,src/06_report/build_report.py,results/tables/partC_appendix.csv,model+term,PPML drop Charles Mix|tree_chg_pp_1990_2012,p,.3f,0.004,
+report/report.md,7,,result,src/06_report/build_report.py,results/tables/partC_appendix.csv,model+term,"PPML drop Black Hills (Pennington, Lawrence, Custer)|tree_chg_pp_1990_2012",p,.2g,7e-05,
+report/report.md,05,,result,src/06_report/build_report.py,results/tables/partC_appendix.csv,model+term,"PPML drop Black Hills (Pennington, Lawrence, Custer)|tree_chg_pp_1990_2012",p,.2g,7e-05,
+report/report.md,1.28,,result,src/06_report/build_report.py,results/tables/partC_appendix.csv,model+term,PPML drop Gregory and Charles Mix|tree_chg_pp_1990_2012,irr,.2f,1.28,
+report/report.md,0.50,,result,src/06_report/build_report.py,results/tables/partC_appendix.csv,model+term,PPML drop Gregory and Charles Mix|tree_chg_pp_1990_2012,p,.2f,0.50,
+report/report.md,11,Figure 11,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,20,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,cooks_dropped,value,",.0f",20,
+report/report.md,4,4,literal,src/06_report/build_report.py,,,,,,,Cook's distance cut-off 4/n (study design)
+report/report.md,4,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,cooks_remaining_nonzero,value,",.0f",4,
+report/report.md,0.0041,,result,src/06_report/build_report.py,results/tables/partC_appendix.csv,model+term,"Negative binomial (NB2), HC0|tree_chg_pp_1990_2012",p,.2g,0.0041,
+report/report.md,66,,result,src/06_report/build_report.py,results/tables/partC_appendix.csv,model+term,"PPML, suppressed counts at lower bound (imputation sensitivity)|tree_chg_pp_1990_2012",n,.0f,66,
+report/report.md,6.3,,result,src/06_report/build_report.py,results/tables/partC_appendix.csv,model+term,"PPML, suppressed counts at lower bound (imputation sensitivity)|tree_chg_pp_1990_2012",p,.2g,6.3e-06,
+report/report.md,06,,result,src/06_report/build_report.py,results/tables/partC_appendix.csv,model+term,"PPML, suppressed counts at lower bound (imputation sensitivity)|tree_chg_pp_1990_2012",p,.2g,6.3e-06,
+report/report.md,0.07,,result,src/06_report/build_report.py,results/tables/partC_appendix.csv,model+term,"OLS log(1+count), HC3|tree_chg_pp_1990_2012",p,.2f,0.07,
+report/report.md,0.12,,result,src/06_report/build_report.py,results/tables/partC_resid_moran.csv,model,PPML main,moran_I,.2f,0.12,
+report/report.md,0.08,,result,src/06_report/build_report.py,results/tables/partC_resid_moran.csv,model,PPML main,p_perm,.2f,0.08,
+report/report.md,6.18,,result,src/06_report/build_report.py,results/tables/partC_main_python.csv,term,gpgi,irr,.2f,6.18,
+report/report.md,2.11,,result,src/06_report/build_report.py,results/tables/partC_main_python.csv,term,gpgi,irr_ci_low,.2f,2.11,
+report/report.md,18.07,,result,src/06_report/build_report.py,results/tables/partC_main_python.csv,term,gpgi,irr_ci_high,.2f,18.07,
+report/report.md,2024,2024,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2014,2014,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2023,2023,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,14,Figure 14,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,2025,2025,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2014,2014,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2023,2023,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,14%,,result,src/06_report/build_report.py,results/tables/partD_checks.csv,check,"share of cattle ops in [0,1], 2022",min,.0%,14%,
+report/report.md,54%,,result,src/06_report/build_report.py,results/tables/partD_checks.csv,check,"share of cattle ops in [0,1], 2022",max,.0%,54%,
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,16,Figure 16,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,-0.0022,,result,src/06_report/build_report.py,results/tables/partD_ame.csv,model,H-D1 main,ame,.4f,-0.0022,
+report/report.md,95%,95%,literal,src/06_report/build_report.py,,,,,,,confidence level
+report/report.md,-0.023,,result,src/06_report/build_report.py,results/tables/partD_ame.csv,model,H-D1 main,ci_low,.3f,-0.023,
+report/report.md,0.018,,result,src/06_report/build_report.py,results/tables/partD_ame.csv,model,H-D1 main,ci_high,.3f,0.018,
+report/report.md,40,,result,src/06_report/build_report.py,results/tables/partD_ame.csv,model,H-D1 main,n,.0f,40,
+report/report.md,15,Figure 15,literal,src/06_report/build_report.py,,,,,,,figure number in report
+report/report.md,2017,2017,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,49,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-D2|OLS on change 2017→2022,n,s,49,
+report/report.md,66,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,n_counties,value,",.0f",66,
+report/report.md,0.0016,,result,src/06_report/build_report.py,results/tables/partD_ame.csv,model,appendix: log cattle inventory control,ame,.4f,0.0016,
+report/report.md,-0.015,,result,src/06_report/build_report.py,results/tables/partD_ame.csv,model,appendix: log cattle inventory control,ci_low,.3f,-0.015,
+report/report.md,0.019,,result,src/06_report/build_report.py,results/tables/partD_ame.csv,model,appendix: log cattle inventory control,ci_high,.3f,0.019,
+report/report.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,0.05,0.05,literal,src/06_report/build_report.py,,,,,,,pre-registered significance level
+report/report.md,95%,95%,literal,src/06_report/build_report.py,,,,,,,confidence level
+report/report.md,1.73,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-A1|main,p_value,.3g,1.73e-06,
+report/report.md,06,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-A1|main,p_value,.3g,1.73e-06,
+report/report.md,1832.0000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-A1|main,statistic,s,W+ = 1832.0000,
+report/report.md,0.001,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-A2|main,p_value,.3g,0.001,
+report/report.md,0.4364,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-A2|main,statistic,s,Moran's I = 0.4364,
+report/report.md,0.426,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-A3|main,p_value,.3g,0.426,
+report/report.md,425.0000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-A3|main,statistic,s,U (West) = 425.0000,
+report/report.md,0,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|mechanical (314), medium infestation, without EQIP",statistic,s,P(NPV>0) 0.000–0.000 across 8 regions,
+report/report.md,0.000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|mechanical (314), medium infestation, without EQIP",statistic,s,P(NPV>0) 0.000–0.000 across 8 regions,
+report/report.md,0.000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|mechanical (314), medium infestation, without EQIP",statistic,s,P(NPV>0) 0.000–0.000 across 8 regions,
+report/report.md,8,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|mechanical (314), medium infestation, without EQIP",statistic,s,P(NPV>0) 0.000–0.000 across 8 regions,
+report/report.md,0,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|mechanical (314), medium infestation, without EQIP",decision,s,Fail to reject H0 in every region (all draws NPV ≤ 0),
+report/report.md,314,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|mechanical (314), medium infestation, without EQIP",variant,s,"mechanical (314), medium infestation, without EQIP",
+report/report.md,0,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|mechanical (314), medium infestation, with EQIP",statistic,s,P(NPV>0) 0.000–0.190 across 8 regions,
+report/report.md,0.000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|mechanical (314), medium infestation, with EQIP",statistic,s,P(NPV>0) 0.000–0.190 across 8 regions,
+report/report.md,0.190,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|mechanical (314), medium infestation, with EQIP",statistic,s,P(NPV>0) 0.000–0.190 across 8 regions,
+report/report.md,8,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|mechanical (314), medium infestation, with EQIP",statistic,s,P(NPV>0) 0.000–0.190 across 8 regions,
+report/report.md,314,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|mechanical (314), medium infestation, with EQIP",variant,s,"mechanical (314), medium infestation, with EQIP",
+report/report.md,0,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|exploratory: prescribed fire (338; heavy uses 314), medium infestation, without EQIP",statistic,s,P(NPV>0) 0.000–0.400 across 8 regions,
+report/report.md,0.000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|exploratory: prescribed fire (338; heavy uses 314), medium infestation, without EQIP",statistic,s,P(NPV>0) 0.000–0.400 across 8 regions,
+report/report.md,0.400,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|exploratory: prescribed fire (338; heavy uses 314), medium infestation, without EQIP",statistic,s,P(NPV>0) 0.000–0.400 across 8 regions,
+report/report.md,8,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|exploratory: prescribed fire (338; heavy uses 314), medium infestation, without EQIP",statistic,s,P(NPV>0) 0.000–0.400 across 8 regions,
+report/report.md,338,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|exploratory: prescribed fire (338; heavy uses 314), medium infestation, without EQIP",variant,s,"exploratory: prescribed fire (338; heavy uses 314), medium infestation, without EQIP",
+report/report.md,314,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|exploratory: prescribed fire (338; heavy uses 314), medium infestation, without EQIP",variant,s,"exploratory: prescribed fire (338; heavy uses 314), medium infestation, without EQIP",
+report/report.md,0,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|exploratory: prescribed fire (338; heavy uses 314), medium infestation, with EQIP",statistic,s,P(NPV>0) 0.000–0.831 across 8 regions,
+report/report.md,0.000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|exploratory: prescribed fire (338; heavy uses 314), medium infestation, with EQIP",statistic,s,P(NPV>0) 0.000–0.831 across 8 regions,
+report/report.md,0.831,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|exploratory: prescribed fire (338; heavy uses 314), medium infestation, with EQIP",statistic,s,P(NPV>0) 0.000–0.831 across 8 regions,
+report/report.md,8,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|exploratory: prescribed fire (338; heavy uses 314), medium infestation, with EQIP",statistic,s,P(NPV>0) 0.000–0.831 across 8 regions,
+report/report.md,338,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|exploratory: prescribed fire (338; heavy uses 314), medium infestation, with EQIP",variant,s,"exploratory: prescribed fire (338; heavy uses 314), medium infestation, with EQIP",
+report/report.md,314,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B1|exploratory: prescribed fire (338; heavy uses 314), medium infestation, with EQIP",variant,s,"exploratory: prescribed fire (338; heavy uses 314), medium infestation, with EQIP",
+report/report.md,0,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|mechanical (314), without EQIP",statistic,s,P(diff>0) 1.000–1.000,
+report/report.md,1.000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|mechanical (314), without EQIP",statistic,s,P(diff>0) 1.000–1.000,
+report/report.md,1.000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|mechanical (314), without EQIP",statistic,s,P(diff>0) 1.000–1.000,
+report/report.md,8,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|mechanical (314), without EQIP",decision,s,Reject H0 in 8 of 8 regions,
+report/report.md,8,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|mechanical (314), without EQIP",decision,s,Reject H0 in 8 of 8 regions,
+report/report.md,314,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|mechanical (314), without EQIP",variant,s,"mechanical (314), without EQIP",
+report/report.md,0,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|mechanical (314), with EQIP",statistic,s,P(diff>0) 0.414–1.000,
+report/report.md,0.414,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|mechanical (314), with EQIP",statistic,s,P(diff>0) 0.414–1.000,
+report/report.md,1.000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|mechanical (314), with EQIP",statistic,s,P(diff>0) 0.414–1.000,
+report/report.md,3,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|mechanical (314), with EQIP",decision,s,Reject H0 in 3 of 8 regions,
+report/report.md,8,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|mechanical (314), with EQIP",decision,s,Reject H0 in 3 of 8 regions,
+report/report.md,314,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|mechanical (314), with EQIP",variant,s,"mechanical (314), with EQIP",
+report/report.md,0,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), without EQIP",statistic,s,P(diff>0) 1.000–1.000,
+report/report.md,1.000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), without EQIP",statistic,s,P(diff>0) 1.000–1.000,
+report/report.md,1.000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), without EQIP",statistic,s,P(diff>0) 1.000–1.000,
+report/report.md,8,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), without EQIP",decision,s,Reject H0 in 8 of 8 regions,
+report/report.md,8,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), without EQIP",decision,s,Reject H0 in 8 of 8 regions,
+report/report.md,338,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), without EQIP",variant,s,"exploratory: prescribed fire (338; heavy uses 314), without EQIP",
+report/report.md,314,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), without EQIP",variant,s,"exploratory: prescribed fire (338; heavy uses 314), without EQIP",
+report/report.md,0,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), with EQIP",statistic,s,P(diff>0) 0.505–1.000,
+report/report.md,0.505,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), with EQIP",statistic,s,P(diff>0) 0.505–1.000,
+report/report.md,1.000,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), with EQIP",statistic,s,P(diff>0) 0.505–1.000,
+report/report.md,3,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), with EQIP",decision,s,Reject H0 in 3 of 8 regions,
+report/report.md,8,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), with EQIP",decision,s,Reject H0 in 3 of 8 regions,
+report/report.md,338,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), with EQIP",variant,s,"exploratory: prescribed fire (338; heavy uses 314), with EQIP",
+report/report.md,314,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-B2|exploratory: prescribed fire (338; heavy uses 314), with EQIP",variant,s,"exploratory: prescribed fire (338; heavy uses 314), with EQIP",
+report/report.md,1,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-B3|mechanical (314),statistic,s,1 of 24 region × infestation scenarios flip,
+report/report.md,24,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-B3|mechanical (314),statistic,s,1 of 24 region × infestation scenarios flip,
+report/report.md,0.46,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-B3|mechanical (314),decision,s,Reject H0 at central values — knife-edge (flip within rounding); not robust (Monte Carlo flip probability ≤ 0.46),
+report/report.md,314,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-B3|mechanical (314),variant,s,mechanical (314),
+report/report.md,4,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-B3|exploratory: prescribed fire (338; heavy uses 314),statistic,s,4 of 24 region × infestation scenarios flip,
+report/report.md,24,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-B3|exploratory: prescribed fire (338; heavy uses 314),statistic,s,4 of 24 region × infestation scenarios flip,
+report/report.md,0.51,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-B3|exploratory: prescribed fire (338; heavy uses 314),decision,s,Reject H0 at central values; not robust (Monte Carlo flip probability ≤ 0.51),
+report/report.md,338,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-B3|exploratory: prescribed fire (338; heavy uses 314),variant,s,exploratory: prescribed fire (338; heavy uses 314),
+report/report.md,314,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-B3|exploratory: prescribed fire (338; heavy uses 314),variant,s,exploratory: prescribed fire (338; heavy uses 314),
+report/report.md,0.000131,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-C1|main model (with GPGI),p_value,.3g,0.000131,
+report/report.md,3.825,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-C1|main model (with GPGI),statistic,s,"z = 3.825; permutation p = 0.012 (more conservative, n = 50)",
+report/report.md,0.012,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-C1|main model (with GPGI),statistic,s,"z = 3.825; permutation p = 0.012 (more conservative, n = 50)",
+report/report.md,50,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-C1|main model (with GPGI),statistic,s,"z = 3.825; permutation p = 0.012 (more conservative, n = 50)",
+report/report.md,0.000832,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-C1|robustness: model without GPGI,p_value,.3g,0.000832,
+report/report.md,3.342,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-C1|robustness: model without GPGI,statistic,s,z = 3.342,
+report/report.md,0.000443,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-C2|corr(GPGI, encroachment) = 0.093",p_value,.3g,0.000443,
+report/report.md,3.324,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-C2|corr(GPGI, encroachment) = 0.093",statistic,s,z = 3.324,
+report/report.md,0.093,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-C2|corr(GPGI, encroachment) = 0.093",variant,s,"corr(GPGI, encroachment) = 0.093",
+report/report.md,0.835,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-D1|main (share of cattle operations, 2022)",p_value,.3g,0.835,
+report/report.md,-0.208,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-D1|main (share of cattle operations, 2022)",statistic,s,z = -0.208,
+report/report.md,2022,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,"H-D1|main (share of cattle operations, 2022)",variant,s,"main (share of cattle operations, 2022)",
+report/report.md,0.964,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-D2|OLS on change 2017→2022,p_value,.3g,0.964,
+report/report.md,0.045,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-D2|OLS on change 2017→2022,statistic,s,t = 0.045,
+report/report.md,2017,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-D2|OLS on change 2017→2022,variant,s,OLS on change 2017→2022,
+report/report.md,2022,,result,src/06_report/build_report.py,results/tables/hypothesis_outcomes.csv,hypothesis+variant,H-D2|OLS on change 2017→2022,variant,s,OLS on change 2017→2022,
+report/report.md,16,,result,src/06_report/build_report.py,results/tables/report_derived.csv,item,eqip_n_suppressed_counties,value,",.0f",16,
+report/report.md,2021,2021,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2021,2021,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,22.5%,,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,main,level_pct_diff,.1f,22.5,
+report/report.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/report.md,2012,2012,literal,src/06_report/build_report.py,,,,,,,calendar/fiscal year of the data or study design
+report/extension_factsheet.md,"722,452",,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,main,tree_ac_1990,",.0f","722,452",
+report/extension_factsheet.md,1990,1990,literal,src/06_report/build_report.py,,,,,,,year
+report/extension_factsheet.md,"901,996",,result,src/06_report/build_report.py,results/tables/partA_validation_state.csv,mask,main,tree_ac_2022,",.0f","901,996",
+report/extension_factsheet.md,2022,2022,literal,src/06_report/build_report.py,,,,,,,year
+report/extension_factsheet.md,2025,2025,literal,src/06_report/build_report.py,,,,,,,year
+report/extension_factsheet.md,$36.50,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,aum_price_usd_2025,central,.2f,36.50,
+report/extension_factsheet.md,$77.30,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,mechanical_cost_low_usd_per_ac,central,.2f,77.30,
+report/extension_factsheet.md,$458.61,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,mechanical_cost_medium_usd_per_ac,central,.2f,458.61,
+report/extension_factsheet.md,$60.89,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,fire_cost_low_usd_per_ac,central,.2f,60.89,
+report/extension_factsheet.md,20,,result,src/06_report/build_report.py,results/tables/partB_parameters_global.csv,param,horizon_yr,central,.0f,20,
+report/extension_factsheet.md,-$420,,result,src/06_report/build_report.py,results/tables/partB_npv_central.csv,cost_set+sdsu_region+infestation+eqip+horizon,mechanical|Southeast|medium|False|20,npv_usd_per_ac,",.0f",-420,
+report/extension_factsheet.md,-$76,,result,src/06_report/build_report.py,results/tables/partB_npv_central.csv,cost_set+sdsu_region+infestation+eqip+horizon,mechanical|Southeast|medium|True|20,npv_usd_per_ac,",.0f",-76,
+report/extension_factsheet.md,-$12,,result,src/06_report/build_report.py,results/tables/partB_npv_central.csv,cost_set+sdsu_region+infestation+eqip+horizon,fire|Southeast|medium|False|20,npv_usd_per_ac,",.0f",-12,
+report/extension_factsheet.md,$34,,result,src/06_report/build_report.py,results/tables/partB_npv_central.csv,cost_set+sdsu_region+infestation+eqip+horizon,fire|Southeast|medium|True|20,npv_usd_per_ac,",.0f",34,
+report/extension_factsheet.md,6,6,literal,src/06_report/build_report.py,,,,,,,"tree height in feet, OSU Extension NREM-5053 / NREM-2902"

@@ -1,0 +1,3 @@
+hypothesis,variant,test,n,statistic,p_value,effect,ci_95,decision,reason
+H-D1,"main (share of cattle operations, 2022)","fractional logit, HC0; z-test on AME (delta method)",40,z = -0.208,0.835107228544377,AME = -0.00218 per pp of pre-period change,"[-0.02270, 0.01834]",Fail to reject H0 (not evidence of no association),county aggregates: no inference about individual farmers (ecological fallacy)
+H-D2,OLS on change 2017→2022,"two-sided t-test, HC3",49,t = 0.045,0.9643836056735018,coef = 0.00076 share points per pp,"[-0.03276, 0.03429]",Fail to reject H0 (not evidence of no association),county aggregates: no inference about individual farmers (ecological fallacy)

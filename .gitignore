@@ -1,0 +1,23 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/raw/rap/*.tif
+data/raw/nlcd/*.zip
+data/raw/nlcd/*.tif
+data/raw/tiger/*.zip
+data/raw/nrcs_fa/*.zip
+data/raw/landfire/*.tif
+*.part
+*.part.tif
+.cleanroom/
+
+# large raw files and the NRCS payment-schedule capture are distributed in the GitHub Release (make fetch_release)
+data/raw/landfire/
+data/raw/nlcd/*.tif
+data/raw/rap/*.tif
+data/raw/tiger/*.zip
+data/raw/nrcs_fa/*.zip
+data/clean/*.tif
+data/raw/nrcs_payment/sd_eqip1_payment_schedule_results.html
+release_zips/

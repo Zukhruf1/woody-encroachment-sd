@@ -1,0 +1,97 @@
+cost_set,sdsu_region,infestation,p_flip
+mechanical,Central,low,0.0
+mechanical,Central,medium,0.0
+mechanical,Central,heavy,0.0007
+mechanical,East Central,low,0.0026
+mechanical,East Central,medium,0.0
+mechanical,East Central,heavy,0.0307
+mechanical,North Central,low,0.0
+mechanical,North Central,medium,0.0
+mechanical,North Central,heavy,0.0
+mechanical,Northeast,low,0.0023
+mechanical,Northeast,medium,0.0
+mechanical,Northeast,heavy,0.2657
+mechanical,Northwest,low,0.109
+mechanical,Northwest,medium,0.0745
+mechanical,Northwest,heavy,0.1645
+mechanical,South Central,low,0.0889
+mechanical,South Central,medium,0.0315
+mechanical,South Central,heavy,0.2156
+mechanical,Southeast,low,0.1235
+mechanical,Southeast,medium,0.0188
+mechanical,Southeast,heavy,0.4638
+mechanical,Southwest,low,0.1771
+mechanical,Southwest,medium,0.1902
+mechanical,Southwest,heavy,0.2839
+fire,Central,low,0.0009
+fire,Central,medium,0.0934
+fire,Central,heavy,0.0007
+fire,East Central,low,0.0498
+fire,East Central,medium,0.2331
+fire,East Central,heavy,0.0307
+fire,North Central,low,0.0
+fire,North Central,medium,0.0
+fire,North Central,heavy,0.0
+fire,Northeast,low,0.1101
+fire,Northeast,medium,0.256
+fire,Northeast,heavy,0.2657
+fire,Northwest,low,0.1644
+fire,Northwest,medium,0.3177
+fire,Northwest,heavy,0.1645
+fire,South Central,low,0.1806
+fire,South Central,medium,0.3593
+fire,South Central,heavy,0.2156
+fire,Southeast,low,0.3478
+fire,Southeast,medium,0.505
+fire,Southeast,heavy,0.4638
+fire,Southwest,low,0.2047
+fire,Southwest,medium,0.3859
+fire,Southwest,heavy,0.2839
+fire_steep,Central,low,0.0
+fire_steep,Central,medium,0.0002
+fire_steep,Central,heavy,0.0007
+fire_steep,East Central,low,0.0
+fire_steep,East Central,medium,0.0266
+fire_steep,East Central,heavy,0.0307
+fire_steep,North Central,low,0.0
+fire_steep,North Central,medium,0.0
+fire_steep,North Central,heavy,0.0
+fire_steep,Northeast,low,0.0
+fire_steep,Northeast,medium,0.2332
+fire_steep,Northeast,heavy,0.2657
+fire_steep,Northwest,low,0.0183
+fire_steep,Northwest,medium,0.2151
+fire_steep,Northwest,heavy,0.1645
+fire_steep,South Central,low,0.0177
+fire_steep,South Central,medium,0.2006
+fire_steep,South Central,heavy,0.2156
+fire_steep,Southeast,low,0.012
+fire_steep,Southeast,medium,0.403
+fire_steep,Southeast,heavy,0.4638
+fire_steep,Southwest,low,0.1534
+fire_steep,Southwest,medium,0.2651
+fire_steep,Southwest,heavy,0.2839
+mechanical_small_shrub,Central,low,0.0
+mechanical_small_shrub,Central,medium,0.0147
+mechanical_small_shrub,Central,heavy,0.1777
+mechanical_small_shrub,East Central,low,0.019
+mechanical_small_shrub,East Central,medium,0.0807
+mechanical_small_shrub,East Central,heavy,0.3568
+mechanical_small_shrub,North Central,low,0.0
+mechanical_small_shrub,North Central,medium,0.0
+mechanical_small_shrub,North Central,heavy,0.0
+mechanical_small_shrub,Northeast,low,0.0297
+mechanical_small_shrub,Northeast,medium,0.3562
+mechanical_small_shrub,Northeast,heavy,0.1565
+mechanical_small_shrub,Northwest,low,0.124
+mechanical_small_shrub,Northwest,medium,0.2737
+mechanical_small_shrub,Northwest,heavy,0.4268
+mechanical_small_shrub,South Central,low,0.1285
+mechanical_small_shrub,South Central,medium,0.2908
+mechanical_small_shrub,South Central,heavy,0.5487
+mechanical_small_shrub,Southeast,low,0.2092
+mechanical_small_shrub,Southeast,medium,0.5687
+mechanical_small_shrub,Southeast,heavy,0.4177
+mechanical_small_shrub,Southwest,low,0.1367
+mechanical_small_shrub,Southwest,medium,0.3688
+mechanical_small_shrub,Southwest,heavy,0.5057

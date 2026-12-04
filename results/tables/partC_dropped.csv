@@ -1,0 +1,17 @@
+fips,county_name,eqip_314_338_n_flag
+46003,Aurora,suppressed_year|ok
+46013,Brown,suppressed_year|suppressed_year
+46021,Campbell,suppressed_year|suppressed_year
+46025,Clark,ok|suppressed_year
+46035,Davison,ok|suppressed_year
+46037,Day,suppressed_year|from_total_row_real_approx
+46041,Dewey,ok|suppressed_year
+46049,Faulk,ok|suppressed_year
+46051,Grant,suppressed_year|from_total_row_real_approx
+46057,Hamlin,suppressed_year|suppressed_year
+46061,Hanson,suppressed_year|suppressed_year
+46067,Hutchinson,suppressed_year|ok
+46087,McCook,suppressed_year|suppressed_year
+46095,Mellette,ok|suppressed_year
+46111,Sanborn,ok|suppressed_year
+46135,Yankton,from_total_row_real_approx|suppressed_year

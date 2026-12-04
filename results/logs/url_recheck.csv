@@ -1,0 +1,24 @@
+key,url,http_status,evidence,doi,doi_check,checked,ok
+allred2021rap,,doi-verified,no URL field; DOI resolved via saved Crossref record,10.1111/2041-210x.13564,crossref record saved,2026-12-04,True
+morford2022,,doi-verified,no URL field; DOI resolved via saved Crossref record,10.1111/1365-2664.14288,crossref record saved,2026-12-04,True
+rapdata,https://rangeland.ntsg.umt.edu/data/rap/rap-vegetation-cover/v3/,200,reachable now,,,2026-12-04,True
+wlfw2023sd,https://wlfw.org/yieldgap/SouthDakota/index.html,200,reachable now,,,2026-12-04,True
+nlcd2021,https://www.mrlc.gov/geoserver/mrlc_download/wcs,verified-archived,opened 2026-11-26; raw copy data/raw/nlcd/nlcd2021_lc_sd_tile_00.tif (sha256 in MANIFEST); now 500,,,2026-12-04,True
+landfire2016bps,https://edcintl.cr.usgs.gov/geoserver/landfire_wcs/conus_2016/wcs,verified-archived,opened 2026-11-27; raw copy data/raw/landfire/lf2016_bps_sd_tile_00.tif (sha256 in MANIFEST); now 500,,,2026-12-04,True
+tiger2023,https://www2.census.gov/geo/tiger/TIGER2023/COUNTY/tl_2023_us_county.zip,200,reachable now,,,2026-12-04,True
+nassquickstats,https://quickstats.nass.usda.gov/api,200,reachable now,,,2026-12-04,True
+nrcsfa,https://www.nrcs.usda.gov/sites/default/files/2023-08/financial-assistance-data.zip,200,reachable now,,,2026-12-04,True
+nrcspayment,https://www.nrcs.usda.gov/getting-assistance/payment-schedules,verified-archived,opened 2026-11-28; raw copy data/raw/nrcs_payment/sd_practice_scenarios_338.txt (sha256 in MANIFEST); now ReadTimeout,,,2026-12-04,True
+nrcsgpgi2024,https://www.nrcs.usda.gov/news/nrcs-announces-application-date-for-great-plains-grassland-initiative,verified-archived,opened 2026-11-28; raw copy data/raw/gpgi/nrcs_gpgi_news_2024.html (sha256 in MANIFEST); now ConnectionError,,,2026-12-04,True
+le2026,https://extension.sdstate.edu/sites/default/files/2026-06/P-00117-2026-v2.pdf,200,reachable now,,,2026-12-04,True
+smart2020,https://extension.sdstate.edu/sites/default/files/2021-05/S-0013-51.pdf,200,reachable now,,,2026-12-04,True
+meehan2018,https://www.nrcs.usda.gov/sites/default/files/2022-10/Determining%20Carry%20Capacity%20and%20Stocking%20Rates%20_ND.pdf,200,reachable now,,,2026-12-04,True
+fogarty2023losses,https://www.nrcs.usda.gov/sites/default/files/2023-07/GPGEP_UNL_01_Production%20Losses.pdf,200,reachable now,,,2026-12-04,True
+fogarty2023brush,https://www.nrcs.usda.gov/sites/default/files/2023-07/GPGEP_UNL_02_Brush%20Management.pdf,200,reachable now,,,2026-12-04,True
+weirnd,https://pods.okstate.edu/fact-sheets/NREM-5053.pdf,200,reachable now,,,2026-12-04,True
+crockford2017,https://pods.okstate.edu/fact-sheets/NREM-2902.pdf,200,reachable now,,,2026-12-04,True
+omba4,https://obamawhitehouse.archives.gov/sites/default/files/omb/assets/omb/circulars/a004/a-4.pdf,200,reachable now,,,2026-12-04,True
+beanipa,https://apps.bea.gov/national/Release/TXT/NipaDataA.txt,200,reachable now,,,2026-12-04,True
+pysal,https://pysal.org/,200,reachable now,,,2026-12-04,True
+statsmodels,https://www.statsmodels.org/,200,reachable now,,,2026-12-04,True
+fixest,https://cran.r-project.org/package=fixest,200,reachable now,,,2026-12-04,True

@@ -1,0 +1,4 @@
+hypothesis,variant,test,n,statistic,p_value,effect,ci_95,decision,reason
+H-C1,main model (with GPGI),"two-sided z-test, PPML robust (HC0) SE",50,"z = 3.825; permutation p = 0.012 (more conservative, n = 50)",0.00013092283158869922,IRR = 2.7866 per pp of pre-period change,"IRR [1.6481, 4.7113]",Reject H0,"permutation p (1,000 shuffles) = 0.012; association only (targeting endogeneity, n = 50)"
+H-C2,"corr(GPGI, encroachment) = 0.093",one-sided z-test on GPGI coefficient (H1: more),50,z = 3.324,0.0004430068387847584,IRR = 6.1768,"IRR [2.1113, 18.0707] (two-sided)",Reject H0,
+H-C1,robustness: model without GPGI,"two-sided z-test, PPML HC0",50,z = 3.342,0.0008317718587858886,IRR = 4.0017,"[1.7744, 9.0247]",Reject H0,appendix

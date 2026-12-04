@@ -1,0 +1,34 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+entry=none,label=none,
+note{}={* p \num{< 0.1}, ** p \num{< 0.05}, *** p \num{< 0.01}},
+note{ }={PPML with offset log(rangeland acres); robust (HC0) standard errors in parentheses. EQIP practices 314+338, FY2014–2023. Association, not a causal effect.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]},
+hline{2}={1-4}{solid, black, 0.05em},
+hline{16}={1-4}{solid, black, 0.05em},
+hline{1}={1-4}{solid, black, 0.08em},
+hline{17}={1-4}{solid, black, 0.08em},
+column{2-4}={}{halign=c},
+column{1}={}{halign=l},
+}                     %% tabularray inner close
+& PPML count (main) & PPML count, no GPGI & PPML obligations (real 2025 \$) \\
+Tree-cover change 1990–2012 (pp) & \num{1.025}*** & \num{1.387}*** & \num{1.408}*** \\
+& (\num{0.268}) & (\num{0.415}) & (\num{0.338}) \\
+Tree cover 1990 (\%) & \num{-0.124}** & \num{-0.226}*** & \num{-0.186}*** \\
+& (\num{0.061}) & (\num{0.074}) & (\num{0.058}) \\
+log rangeland acres & \num{0.190} & \num{0.594} & \num{-0.041} \\
+& (\num{0.443}) & (\num{0.908}) & (\num{0.396}) \\
+Cattle per rangeland acre (2017) & \num{2.420} & \num{1.904} & \num{1.469} \\
+& (\num{1.536}) & (\num{2.173}) & (\num{1.768}) \\
+West River & \num{-1.231} & \num{-1.527} & \num{-1.122} \\
+& (\num{0.755}) & (\num{1.338}) & (\num{0.869}) \\
+GPGI county & \num{1.821}*** &  & \num{2.717}*** \\
+& (\num{0.548}) &  & (\num{0.818}) \\
+Constant & \num{-15.169}** & \num{-19.301} & \num{-4.799} \\
+& (\num{5.899}) & (\num{12.054}) & (\num{5.237}) \\
+Num.Obs. & \num{50} & \num{50} & \num{50} \\
+\end{talltblr}
+\end{table}

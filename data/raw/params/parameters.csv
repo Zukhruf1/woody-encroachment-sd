@@ -1,0 +1,10 @@
+parameter,central,low,high,unit,source_title,page_or_table,url,access_date,note
+lb_per_aum,780,780,780,lb oven-dry forage per animal unit month,"Smart, Walker and Gates (2020), SDSU Extension S-0013-51 (stocking rate)","p. 2, Definitions",https://extension.sdstate.edu/sites/default/files/2021-05/S-0013-51.pdf,2026-11-26,26 lb per day x 30 days
+harvest_efficiency,0.25,0.25,0.30,share of forage production,"Meehan, Sedivec, Printz and Brummer (2018), NDSU Extension R1810, Determining carrying capacity and stocking rates for range and pasture in North Dakota (hosted by NRCS)","p. 3, notes 4 and 5 (Table 2)",https://www.nrcs.usda.gov/sites/default/files/2022-10/Determining%20Carry%20Capacity%20and%20Stocking%20Rates%20_ND.pdf,2026-11-26,25% season-long rangeland (central and low); 30% managed tame pasture (high)
+discount_rate,0.05,0.03,0.07,real rate per year,OMB Circular A-4 (2003),"pp. 33-34, Section E",https://obamawhitehouse.archives.gov/sites/default/files/omb/assets/omb/circulars/a004/a-4.pdf,2026-11-27,3% and 7% from A-4; central = midpoint (decision log D-031)
+retreatment_interval_yr,10,5,15,years,assumption,,,,no cited value; varied in the tornado chart only (D-029)
+recovery_ramp_yr,3,1,5,years,assumption,,,,no cited value; varied in the tornado chart only (D-029)
+horizon_yr,20,10,20,years,pre-registration,"docs/hypotheses.md, Model specifications",,,10-year horizon is a sensitivity
+encroached_threshold_pct,10,5,20,percent tree cover (RAP),judgment,,,,no cited threshold exists (D-027)
+n_draws,10000,10000,10000,Monte Carlo draws,pre-registration,"docs/hypotheses.md, Model specifications",,,"at least 10,000 draws, fixed seed"
+fire_max_effective_tree_height_ft,6,6,6,feet,"Weir and Engle, OSU Extension NREM-5053; Crockford et al. (2017), OSU Extension NREM-2902",p. 1 of each,https://pods.okstate.edu/fact-sheets/NREM-5053.pdf ; https://pods.okstate.edu/fact-sheets/NREM-2902.pdf,2026-11-28,design rule: fire not applied to heavy infestation (decision log D-042); not used numerically

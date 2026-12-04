@@ -1,0 +1,4 @@
+hypothesis,test,n,statistic,p_value,effect,ci_95,decision,reason
+H-A1,one-sided Wilcoxon signed-rank (H1: median > 0),66,W+ = 1832.0000,1.734130517792903e-06,mean change (pp) = 0.9569,"[0.5664, 1.3780]",Reject H0,
+H-A2,"global Moran's I, queen contiguity (row-standardized), 999 permutations (one-sided, I > 0)",66,Moran's I = 0.4364,0.001,Moran's I = 0.4364,,Reject H0,
+H-A3,two-sided Mann–Whitney U (West vs East River),66,U (West) = 425.0000,0.4261829384300867,"difference in medians, West − East (pp) = -0.1109","[-0.7152, 0.3938]",Fail to reject H0 (not evidence of no effect),
