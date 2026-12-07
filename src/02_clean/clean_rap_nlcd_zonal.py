@@ -52,7 +52,7 @@ def main():
     with rasterio.open(CLEAN / "bps_class_nlcdgrid.tif") as b:
         assert b.transform == ntr and b.shape == (H, W), "BPS class raster not on NLCD grid"
         bps = b.read(1)
-    # Zonal statistics by hand, in row strips of CHUNK lines so the 284-million-pixel state grid never has to be held
+    # Zonal statistics implemented directly (no zonal-stats library), in row strips of CHUNK lines so the 284-million-pixel state grid never has to be held
     # for all years at once. For each strip: (1) burn county polygons into a raster of county ids on the NLCD grid,
     # (2) build the boolean land-cover masks from the NLCD and BPS classes, (3) warp that year's RAP tree-cover band
     # from EPSG:4326 onto the same strip, (4) count pixels by (county, cover value) with one bincount per mask.

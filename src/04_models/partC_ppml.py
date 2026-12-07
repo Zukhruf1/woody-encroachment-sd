@@ -15,7 +15,7 @@ Model, one observation per county i (cross-section, not a panel):
 Estimator: Poisson pseudo-maximum likelihood (a Poisson GLM with log link). It needs only the conditional mean to be
 right, not Poisson-distributed counts, and it keeps the 36 counties with zero obligations.
 Inference: heteroskedasticity-robust (HC0) sandwich standard errors; exp(b) is an incidence rate ratio (IRR).
-Because n = 50, three further checks are reported: an HC3 sandwich computed by hand (class _HC3), a permutation test
+Because n = 50, three further checks are reported: an HC3 sandwich implemented directly (class _HC3), a permutation test
 (1,000 shuffles of enc_i), and leave-out refits without the two largest-obligation counties.
 Sample: the 50 counties with a published 314+338 total; 16 counties with suppressed totals are listed, not set to 0.
 

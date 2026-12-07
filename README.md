@@ -46,7 +46,7 @@ task with function names and line ranges, is in [`docs/technical_research_guide.
 the pipeline from raw data to report is in [`docs/code_walkthrough.md`](docs/code_walkthrough.md).
 
 **Econometric and statistical analysis**
-- Poisson pseudo-maximum likelihood with an exposure offset and robust (HC0) and hand-computed HC3 standard errors;
+- Poisson pseudo-maximum likelihood with an exposure offset and robust (HC0) and small-sample HC3 standard errors (the HC3 sandwich is implemented directly in code, because statsmodels returns HC0 for GLMs when asked for HC3);
   negative binomial and log-linear alternatives; leave-out refits; permutation test with 1,000 shuffles:
   [`src/04_models/partC_ppml.py`](src/04_models/partC_ppml.py) → `results/tables/partC_main_python.csv`, `partC_appendix.csv`, `partC_placebo.csv`.
   The same model in R with `fixest`: [`src/04_models/partC_ppml.R`](src/04_models/partC_ppml.R).
