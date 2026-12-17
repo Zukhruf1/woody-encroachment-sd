@@ -191,7 +191,7 @@ def main():
     D.to_csv(TABLES / "partB_npv_central.csv", index=False)
 
     # ---------------- Monte Carlo (only cited / data-derived parameters vary; same draws for every cost set)
-    # Per region, 10,000 joint draws: beta and g resampled from that region's counties (empirical distribution),
+    # Per region, 10,000 draws: beta and g each resampled independently from that region's counties (empirical distribution),
     # harvest efficiency, AUM value and discount rate uniform on their documented ranges. Treatment costs, K and R are
     # held at central values (they are varied in the tornado chart instead), so the distributions are conditional on cost.
     # Decision rules (decision log D-032): H-B1 rejects NPV ≤ 0 when P(NPV ≤ 0) < 0.05; H-B2 rejects when

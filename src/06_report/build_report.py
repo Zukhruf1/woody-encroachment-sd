@@ -91,7 +91,7 @@ def derived():
 SHORT_TEST = {"H-A1": "Wilcoxon signed-rank, one-sided", "H-A2": "Global Moran's I, permutation", "H-A3": "Mann–Whitney U",
               "H-B1": "Monte Carlo: P(NPV ≤ 0) < α", "H-B2": "Monte Carlo: P(low − heavy ≤ 0) < α",
               "H-B3": "Sign flip at central values", "H-C1": "PPML, robust z-test", "H-C2": "PPML, one-sided z-test",
-              "H-D1": "Fractional logit, AME z-test", "H-D2": "OLS (HC3), t-test"}
+              "H-D1": "Fractional logit, AME z-test", "H-D2": "OLS (HC3), z-test"}
 
 
 def hyp_table(A):

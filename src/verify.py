@@ -185,7 +185,8 @@ def numbers():
         if r["rendered_from_cell"] != fmt_check(cell, r["format"]):
             bad.append(f"{r['number']}: cell {cell} renders {fmt_check(cell, r['format'])} != {r['rendered_from_cell']}")
     ok = not missing and not bad
-    return ok, f"{len(found)} number tokens; uncovered {len(missing)} {missing[:6]}; cell mismatches {len(bad)} {bad[:3]}"
+    return ok, (f"{len(found)} number tokens in report.md ({len(rows)} audit rows; a repeated number in the same context "
+                f"shares a row); uncovered {len(missing)} {missing[:6]}; cell mismatches {len(bad)} {bad[:3]}")
 
 
 def fmt_check(cell, fmt):

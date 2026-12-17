@@ -32,7 +32,7 @@ five minutes once the data are in place.
   late.
 - **EQIP brush and burning obligations are associated with earlier encroachment, but mainly through two counties.**
   - The incidence rate ratio is 2.79 per percentage point.
-  - The permutation p is 0.012 and the small-sample HC3 p is 0.072.
+  - The permutation p is 0.013 and the small-sample HC3 p is 0.072.
   - Without both Gregory and Charles Mix the association disappears (p = 0.50).
   - It is an association, not an effect.
 - **Rotational grazing shows no detectable link to encroachment** (H-D1 and H-D2 not supported; p = 0.84 and 0.96).
@@ -138,7 +138,7 @@ terms do not allow redistribution are cited and linked, and only the numbers the
 | `src/01_download/` | Fetches each source into `data/raw/`; `fetch_release.py` downloads and verifies the Release zips; `check_sources.py` checks every raw file's hash |
 | `src/02_clean/` | One script per source → tidy tables in `data/clean/`; `build_panel.py` merges them into `county_panel.csv` (66 rows); `write_codebook.py` documents every column |
 | `src/03_analysis/` | Accounting identities; Part A (`partA_spatial.py`); Part B (`partB_budget.py`, plus the independent R check `partB_check.R`) |
-| `src/04_models/` | Part C in Python and R (`partC_ppml.py`, `partC_ppml.R`, compared by `partC_compare.py`; a Stata version for reference); Part D (`partD_adoption.py`) |
+| `src/04_models/` | Part C in Python and R (`partC_ppml.py`, `partC_ppml.R`, compared by `partC_compare.py`; a Stata version for reference, not executed); Part D (`partD_adoption.py`) |
 | `src/05_figures/` | County maps (`maps.py`); key-finding figures: `fig0_overview.py`, `figs_partA.py`, `figs_partB.py` (Python), `figs_partC.R`, `figs_partD.R` (R, ggplot2) |
 | `src/06_report/` | Assembles the hypothesis table, builds the report with a number auditor, checks references, writes the scorecard |
 | `src/verify.py`, `src/cleanroom.py` | Validation suite and rebuild-from-raw check |
@@ -196,13 +196,16 @@ All exhibits are written to `results/figures/` as 300 dpi PNG and PDF (maps as P
 
 ## Validation
 
-`make verify` runs every check below and fails if any slips. The scorecard is in `results/accuracy_scorecard.csv`.
+`make verify` runs every check below and fails if any slips. The one check that fails by design, the WLFW level
+(below), passes `make verify` only because its cause is documented in decision log D-018. The scorecard is in
+`results/accuracy_scorecard.csv`.
 
 - **Raw data.** Every raw file matches its recorded sha256.
 - **Accounting.** County sums of EQIP and cattle figures equal the state totals, allowing for counties the agencies
   withhold.
-- **Two implementations.** Part C was estimated in Python and in R, and the results agree to 1e-10 in coefficients.
-  One county's budget was recomputed in a separate R script and matches to the cent.
+- **Two implementations.** The Part C main model was estimated in Python (statsmodels) and in R (fixest); the
+  coefficients agree to within 2.9e-10 and the robust standard errors to within 1.1e-5. One county's budget was
+  recomputed in a separate R script and matches to within 1e-13 dollars.
 - **Small samples.** Permutation tests are used for Part C and for Moran's I.
 - **Clean room.** Every cleaned file and result is deleted, the pipeline is rebuilt from raw data, and every table
   matches to 6 significant digits.

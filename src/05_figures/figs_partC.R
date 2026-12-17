@@ -106,7 +106,8 @@ c2 <- ggplot(perm, aes(x = beta_perm)) +
              linewidth = 0.9) +
   geom_vline(xintercept = -pl$beta_real, colour = okabe_ito[["vermillion"]],
              linewidth = 0.5, linetype = "dashed") +
-  annotate("text", x = pl$beta_real, y = Inf, vjust = 1.5, hjust = -0.05,
+  # label sits to the left of the observed-coefficient line so it stays inside the plot panel
+  annotate("text", x = pl$beta_real, y = Inf, vjust = 1.5, hjust = 1.05,
            size = 2.8,
            label = sprintf("observed b = %.2f\ntwo-sided p = %.3f",
                            pl$beta_real, pl$p_perm_two_sided)) +
@@ -116,7 +117,7 @@ c2 <- ggplot(perm, aes(x = beta_perm)) +
     title = "Permutation test: 1,000 random reassignments of encroachment",
     caption = paste0(
       "Solid line: observed coefficient; dashed: its mirror image (two-sided ",
-      "test). Source: results/tables/partC_permutation_draws.csv."
+      "test).\nSource: results/tables/partC_permutation_draws.csv."
     )
   ) +
   theme_pkg()
@@ -139,7 +140,7 @@ c3 <- ggplot(md, aes(x = tree_chg_pp_1990_2012, y = per_1000ac)) +
     title = "Two counties carry most of the EQIP brush and burning activity",
     caption = paste0(
       "50 counties with published totals (16 with suppressed totals are not ",
-      "shown). Source: results/tables/partC_model_data.csv."
+      "shown).\nSource: results/tables/partC_model_data.csv."
     )
   ) +
   theme_pkg()

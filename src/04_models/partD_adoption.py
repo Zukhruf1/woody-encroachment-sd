@@ -127,8 +127,9 @@ def main():
     tabs.append(tidy(ols, "H-D2 OLS, change in share 2017→2022 (HC3)"))
     b, s_, pv2 = ols.params[ENC], ols.bse[ENC], ols.pvalues[ENC]
     ci = ols.conf_int().loc[ENC]
-    hyp.append(dict(hypothesis="H-D2", variant="OLS on change 2017→2022", test="two-sided t-test, HC3", n=len(d2),
-                    statistic=f"t = {ols.tvalues[ENC]:.3f}", p_value=pv2, effect=f"coef = {b:.5f} share points per pp",
+    # with a robust covariance statsmodels reports normal-reference z statistics and p-values (use_t=False)
+    hyp.append(dict(hypothesis="H-D2", variant="OLS on change 2017→2022", test="two-sided z-test, HC3", n=len(d2),
+                    statistic=f"z = {ols.tvalues[ENC]:.3f}", p_value=pv2, effect=f"coef = {b:.5f} share points per pp",
                     ci_95=f"[{ci[0]:.5f}, {ci[1]:.5f}]",
                     decision="Reject H0" if pv2 < 0.05 else "Fail to reject H0 (not evidence of no association)",
                     reason="county aggregates: no inference about individual farmers (ecological fallacy)"))

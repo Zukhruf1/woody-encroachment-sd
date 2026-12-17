@@ -55,7 +55,7 @@ def main():
     if st.exists():
         c = pd.read_csv(st).iloc[0]
         add("V5", "clean room", "Clean-room rerun reproduces all tables to 6 significant digits",
-            f"{c.tables_compared} tables, {c.cells_compared} numeric cells, {c.mismatches} mismatches", "6 significant digits",
+            f"{c.tables_compared} tables, {c.cells_compared} cells (text and numeric), {c.mismatches} mismatches", "6 significant digits",
             c.status, "results/logs/cleanroom_status.csv;results/logs/cleanroom_diff.csv")
     else:
         add("V5", "clean room", "Clean-room rerun reproduces all tables to 6 significant digits", "not yet run",

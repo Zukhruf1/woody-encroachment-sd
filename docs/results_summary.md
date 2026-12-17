@@ -41,7 +41,7 @@ treating the same acre early or late.
 **H-C1. Do EQIP brush-management and burning obligations follow earlier encroachment (1990–2012)?**
 - Yes as an association. Each extra percentage point of earlier tree-cover gain goes with 2.79 times as many
   obligations per acre (95% CI 1.65 to 4.71).
-- With only 50 counties, the more conservative tests are weaker: the permutation p is 0.012, and the
+- With only 50 counties, the more conservative tests are weaker: the permutation p is 0.013, and the
   small-sample HC3 test gives p = 0.072.
 - The result rests on two counties, Charles Mix and Gregory, which hold 56% of all obligations. It survives
   dropping either one but not both (IRR 1.28, p = 0.50).

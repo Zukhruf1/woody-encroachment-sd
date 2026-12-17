@@ -48,19 +48,19 @@ OK clean_landfire_bps: {0: 242885186, 1: 17167404, 2: 24220975, 255: 34403}
 NLCD classes (sampled): [11, 21, 22, 23, 24, 31, 41, 42, 43, 52, 71, 81, 82, 90, 95]
 rows 1024/13796  10s
 rows 2048/13796  20s
-rows 3072/13796  29s
-rows 4096/13796  39s
-rows 5120/13796  49s
-rows 6144/13796  58s
-rows 7168/13796  67s
-rows 8192/13796  77s
-rows 9216/13796  88s
-rows 10240/13796  97s
-rows 11264/13796  107s
-rows 12288/13796  113s
-rows 13312/13796  117s
-rows 13796/13796  119s
-OK clean_rap_nlcd_zonal: 159309 histogram rows in 119s
+rows 3072/13796  31s
+rows 4096/13796  42s
+rows 5120/13796  53s
+rows 6144/13796  64s
+rows 7168/13796  74s
+rows 8192/13796  85s
+rows 9216/13796  97s
+rows 10240/13796  109s
+rows 11264/13796  119s
+rows 12288/13796  125s
+rows 13312/13796  130s
+rows 13796/13796  131s
+OK clean_rap_nlcd_zonal: 159309 histogram rows in 132s
 .venv/Scripts/python.exe src/02_clean/build_panel.py
 OK build_panel: 66 rows x 124 cols; EQIP 314+338 count NA in 16 counties; rent fallback 2
 .venv/Scripts/python.exe src/02_clean/write_codebook.py
@@ -130,10 +130,10 @@ cattle_per_rangeland_ac_2017   2.4201 1.5363 0.1152 11.2472
                   west_river  -1.2308 0.7554 0.1032  0.2921
                         gpgi   1.8208 0.5477 0.0009  6.1768
 hypothesis                          variant                                                    statistic  p_value  decision
-      H-C1           main model (with GPGI) z = 3.825; permutation p = 0.012 (more conservative, n = 50) 0.000131 Reject H0
+      H-C1           main model (with GPGI) z = 3.825; permutation p = 0.013 (more conservative, n = 50) 0.000131 Reject H0
       H-C2 corr(GPGI, encroachment) = 0.093                                                    z = 3.324 0.000443 Reject H0
       H-C1   robustness: model without GPGI                                                    z = 3.342 0.000832 Reject H0
-N=50; dropped 16; corr(GPGI,enc)=0.093; resid Moran I=0.119 p=0.077; placebo p=0.012
+N=50; dropped 16; corr(GPGI,enc)=0.093; resid Moran I=0.119 p=0.077; placebo p=0.013
 OK partC_ppml.py
 "C:/Program Files/R/R-4.5.3/bin/Rscript.exe" src/04_models/partC_ppml.R
 OK partC_ppml.R: beta_enc = 1.024809  se = 0.2679427 
@@ -159,7 +159,7 @@ county sum of rotational/MIG ops = state total minus suppressed, 2022 66 3676.00
 appendix: log cattle inventory control 66  0.00165 0.00866  0.19004 0.84928 -0.01532  0.01862
 hypothesis  n  statistic  p_value                                     effect                                           decision
       H-D1 40 z = -0.208 0.835107 AME = -0.00218 per pp of pre-period change Fail to reject H0 (not evidence of no association)
-      H-D2 49  t = 0.045 0.964384         coef = 0.00076 share points per pp Fail to reject H0 (not evidence of no association)
+      H-D2 49  z = 0.045 0.964384         coef = 0.00076 share points per pp Fail to reject H0 (not evidence of no association)
 H-D1 dropped 26 counties (beef cows withheld)
 OK partD_adoption
 .venv/Scripts/python.exe src/06_report/assemble_hypotheses.py
@@ -189,9 +189,9 @@ URL RECHECK: PASS (23/23)
 V1  benchmark            FAIL      change 1990–2022 -6.5% (PASS); 2022 level +22.5% (FAIL — explained in docs/decisions.md D-018)
 V2  accounting           PASS      9 equality identities hold; 16 inequality checks (suppressed counties) hold; 1 area check holds; 3 not checkable (state total suppressed); failures: 0
 V3  dual implementation  PASS      Python vs R: max |Δcoef| 2.9e-10, max |ΔSE| 1.1e-05; Gregory NPV Python -350.46 vs R -350.46
-V4  permutation          PASS      Part C permutation p = 0.012; Moran's I = 0.436, permutation p = 0.001
+V4  permutation          PASS      Part C permutation p = 0.013; Moran's I = 0.436, permutation p = 0.001
 V5  clean room           FAIL      not yet run
-V6  traceability         PASS      numbers_audit: 371 number tokens; uncovered 0 []; cell mismatches 0 []
+V6  traceability         PASS      numbers_audit: 371 number tokens in report.md (362 audit rows; a repeated number in the same context shares a row); uncovered 0 []; cell mismatches 0 []
 V7  references           PASS      23/23 references verified (reachable now, archived copy, or Crossref-verified DOI)
 V8  triangulation        REPORTED  ρ = 0.53 (2017, n = 54); ρ = 0.61 (2022, n = 43)
 make[1]: Leaving directory '~/woody-encroachment-sd'

@@ -194,8 +194,10 @@ def main():
         TABLES / "partC_resid_moran.csv", index=False)
     # ---------------- placebo / permutation inference (check V4)
     # Shuffle the encroachment regressor across counties (other columns stay in place), refit the PPML, and keep b1.
-    # Under H0 the 1,000 shuffled coefficients form the reference distribution; the two-sided p-value is the share
-    # with |b1_shuffled| ≥ |b1_observed|. It does not rely on the large-sample normal approximation.
+    # Under H0 the 1,000 shuffled coefficients form the reference distribution. The two-sided p-value is
+    # (b + 1) / (B + 1), where b is the number of shuffles with |b1_shuffled| ≥ |b1_observed| and B = 1,000: the
+    # observed assignment counts as one of the permutations, so the p-value can never be 0 (Phipson & Smyth, 2010),
+    # the same convention esda uses for Moran's I. It does not rely on the large-sample normal approximation.
     rng = np.random.default_rng(SEED)
     breal = main_res.params[ENC]
     perm = []
@@ -206,7 +208,7 @@ def main():
     perm = np.array(perm)
     pd.DataFrame({"shuffle": np.arange(1, len(perm) + 1), "beta_perm": perm}).to_csv(
         TABLES / "partC_permutation_draws.csv", index=False)
-    p_perm = float((np.abs(perm) >= abs(breal)).mean())
+    p_perm = float(((np.abs(perm) >= abs(breal)).sum() + 1) / (len(perm) + 1))
     pd.DataFrame([dict(beta_real=breal, n_perm=1000, p_perm_two_sided=p_perm, perm_mean=perm.mean(), perm_sd=perm.std(ddof=1))]).to_csv(
         TABLES / "partC_placebo.csv", index=False)
     rows[0]["statistic"] = f"z = {rows[0]['statistic'].split('= ')[1]}; permutation p = {p_perm:.3f} (more conservative, n = {n})"

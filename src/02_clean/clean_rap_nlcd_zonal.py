@@ -102,9 +102,9 @@ def main():
         px[f"rap_nodata_px_main_{y}"] = nodata_px[yi, ids]
     px.to_csv(CLEAN / "rap_zonal_pixel_counts.csv", index=False)
     log_cleaning("D1_D6_rap_nlcd_zonal", rows_in=int(H) * int(W), rows_out=len(out), recoded=0,
-                 flagged=int(nodata_px.sum()),
+                 flagged=int(nodata_px[:, ids].sum()),
                  reason="RAP nearest-resampled to NLCD 30 m EPSG:5070 grid; RAP nodata 255 excluded (flagged count = "
-                        "masked pixels with RAP nodata); histograms by county×year×mask")
+                        "main-mask pixels inside the 66 counties with RAP nodata, summed over years); histograms by county×year×mask")
     print(f"OK clean_rap_nlcd_zonal: {len(out)} histogram rows in {time.time() - t0:.0f}s")
 
 
