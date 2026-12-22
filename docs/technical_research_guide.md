@@ -160,7 +160,7 @@ the Moran statistics.
 | Accounting identities | `src/03_analysis/accounting_identities.py` | County sums against published state totals for EQIP and Census items |
 | Rebuild from raw | `src/cleanroom.py` | Deletes all derived data and results, rebuilds, compares every table cell to 6 significant digits |
 | Number traceability | `src/06_report/auditor.py`, `report_text.py` | Each number in the report is drawn from a named table cell at build time and logged in `numbers_audit.csv` |
-| Validation suite | `src/verify.py`; `tests/test_acceptance.py` | 13 checks and 17 tests on the real data and results |
+| Validation suite | `src/verify.py`; `tests/test_acceptance.py`; `tests/test_paper_claims.py` | 13 checks, 17 acceptance tests, and the paper's headline numbers against the result tables |
 
 ## 5. What this repository does not contain
 

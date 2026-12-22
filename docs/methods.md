@@ -104,9 +104,9 @@ to `results/logs/cleaning_log.csv`. Shared rules: identifiers are read as text, 
 - every hypothesis has a decision;
 - every number in the report is traced and matches its table cell;
 - no placeholder text in code or results;
-- clean-room freshness;
+- that the last clean-room rebuild passed with this version of the code;
 - the scorecard;
-- the acceptance tests (`tests/test_acceptance.py`);
+- the acceptance tests and the paper's headline numbers (`tests/`);
 - that no API key is tracked;
 - the presence of every deliverable.
 

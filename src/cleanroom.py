@@ -1,20 +1,19 @@
 """Clean-room rerun (scorecard check V5): snapshot every generated table, delete data/clean and results,
-run `make all` from the frozen raw data, and compare every CSV cell: numbers to 6 significant digits, text exactly.
+run every pipeline stage from the frozen raw data, and compare every CSV cell: numbers to 6 significant digits, text exactly.
 Writes results/logs/cleanroom_diff.csv and results/logs/cleanroom_status.csv, then re-runs the scorecard."""
 import csv
 import datetime as dt
 import math
-import os
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
+from common import code_sha256
+
 ROOT = Path(__file__).resolve().parents[1]
 SNAP = ROOT / ".cleanroom"
 PY = sys.executable
-MAKE = (os.environ.get("MAKE_EXE") or shutil.which("make")
-        or os.path.join(os.environ.get("LOCALAPPDATA", ""), r"Microsoft\WinGet\Packages\ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe\bin\make.exe"))
 GLOBS = ["results/tables/*.csv", "data/clean/*.csv", "numbers_audit.csv"]
 EXCLUDE = set()  # every generated table is compared
 
@@ -63,7 +62,8 @@ def main():
     numbers = ROOT / "numbers_audit.csv"
     numbers.unlink()
     t0 = dt.datetime.now()
-    r = subprocess.run([MAKE, "all"], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    print("rebuilding from raw data (about 5 minutes) ...", flush=True)
+    r = subprocess.run([PY, str(ROOT / "src" / "run_all.py"), "all"], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
     (ROOT / "results" / "logs").mkdir(parents=True, exist_ok=True)
     log = r.stdout + "\n" + r.stderr
     for home in {str(Path.home()), Path.home().as_posix()}:  # keep local user names out of the committed log
@@ -71,7 +71,12 @@ def main():
     (ROOT / "results" / "logs" / "cleanroom_make.log").write_text(log, encoding="utf-8")
     if r.returncode != 0:
         print(r.stdout[-3000:], r.stderr[-3000:])
-        status = "FAIL"
+        for f in before:  # a crashed rebuild must not cost the previous results
+            (ROOT / f).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(SNAP / f, ROOT / f)
+        shutil.rmtree(SNAP)
+        raise SystemExit("CLEANROOM: FAIL - the rebuild stopped (log above); the previous tables were restored. "
+                         "`git checkout -- results data/clean` also restores the figures.")
     after = set(files())
     rows, cells, mism = [], 0, 0
     for f in before:
@@ -109,11 +114,11 @@ def main():
     commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
     with open(ROOT / "results" / "logs" / "cleanroom_status.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=["status", "tables_compared", "cells_compared", "mismatches", "make_exit", "commit",
-                                           "started", "minutes"])
+                                           "started", "minutes", "code_sha256"])
         w.writeheader()
         w.writerow(dict(status=status, tables_compared=len(before), cells_compared=cells, mismatches=mism, make_exit=r.returncode,
                         commit=commit, started=t0.isoformat(timespec="seconds"),
-                        minutes=round((dt.datetime.now() - t0).total_seconds() / 60, 1)))
+                        minutes=round((dt.datetime.now() - t0).total_seconds() / 60, 1), code_sha256=code_sha256()))
     subprocess.run([PY, str(ROOT / "src" / "06_report" / "scorecard.py")], cwd=ROOT)
     shutil.rmtree(SNAP)
     print(f"CLEANROOM: {status} — {len(before)} tables, {cells} cells, {mism} mismatches")

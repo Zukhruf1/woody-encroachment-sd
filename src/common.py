@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import csv
 import datetime as dt
+import hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,6 +21,14 @@ SEED = 20261126
 
 CLEAN_LOG = LOGS / "cleaning_log.csv"
 CLEAN_FIELDS = ["source", "step", "rows_in", "rows_out", "values_recoded", "values_flagged", "reason"]
+
+
+def code_sha256() -> str:
+    """One sha256 over all pipeline code (line endings ignored), so a clean-room report names the code it tested."""
+    h = hashlib.sha256()
+    for p in sorted((p for p in (ROOT / "src").rglob("*") if p.suffix in (".py", ".R", ".csv")), key=lambda p: p.as_posix()):
+        h.update(p.relative_to(ROOT).as_posix().encode() + p.read_bytes().replace(b"\r\n", b"\n"))
+    return h.hexdigest()
 
 
 def log_cleaning(source: str, rows_in: int, rows_out: int, recoded: int, flagged: int, reason: str,

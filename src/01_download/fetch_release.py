@@ -14,6 +14,7 @@ import hashlib
 import os
 import subprocess
 import sys
+import time
 import zipfile
 from pathlib import Path
 
@@ -41,13 +42,25 @@ def base_url():
     return u.rstrip("/")
 
 
-def download(url, dest):
+def download(url, dest, size, tries=20):
+    """Download url to dest. A dropped connection resumes where it stopped, also after a restart of the script."""
     tmp = dest.with_suffix(".part")
-    with requests.get(url, stream=True, timeout=600) as r:
-        r.raise_for_status()
-        with open(tmp, "wb") as f:
-            for c in r.iter_content(1 << 22):
-                f.write(c)
+    for _ in range(tries):
+        have = tmp.stat().st_size if tmp.exists() else 0
+        if have >= size:
+            break
+        try:
+            with requests.get(url, stream=True, timeout=60, headers={"Range": f"bytes={have}-"}) as r:
+                r.raise_for_status()
+                with open(tmp, "ab" if r.status_code == 206 else "wb") as f:
+                    for c in r.iter_content(1 << 20):
+                        f.write(c)
+        except requests.RequestException as e:
+            print(f"  connection lost at {tmp.stat().st_size if tmp.exists() else 0:,} of {size:,} bytes "
+                  f"({type(e).__name__}); resuming", flush=True)
+            time.sleep(5)
+    else:
+        raise SystemExit(f"FAIL could not download {url}; run the command again to resume")
     tmp.replace(dest)
 
 
@@ -65,6 +78,10 @@ def main():
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--local", type=Path)
     a = ap.parse_args()
+    check = [sys.executable, str(ROOT / "src" / "01_download" / "check_sources.py")]
+    if (ROOT / "data/clean/bps_class_nlcdgrid.tif").exists() and subprocess.run(check, cwd=ROOT, capture_output=True).returncode == 0:
+        print("OK all data files are in place and match their sha256; nothing to download")
+        return
     with open(ROOT / "RELEASE_FILES.csv", newline="", encoding="utf-8") as f:
         meta = {r["zip"]: r for r in csv.DictReader(f)}
     names = ["data_all_raw.zip", "data_clean_rasters.zip"] if a.all else PER_SOURCE
@@ -75,15 +92,16 @@ def main():
         if not z.exists():
             if a.local:
                 raise SystemExit(f"FAIL {n} not found in {a.local}")
-            print(f"downloading {n} …", flush=True)
-            download(f"{base_url()}/{n}", z)
+            print(f"downloading {n} ({int(meta[n]['size_bytes']) / 1e6:,.0f} MB)", flush=True)
+            download(f"{base_url()}/{n}", z, int(meta[n]["size_bytes"]))
         got = sha256(z)
         if got != meta[n]["sha256"]:
+            if not a.local:
+                z.unlink()  # so that the next run downloads it again
             raise SystemExit(f"FAIL sha256 mismatch for {n}: {got} != {meta[n]['sha256']}")
         safe_extract(z, ROOT)
         print(f"OK {n}: sha256 verified, {meta[n]['n_files']} files extracted")
-    r = subprocess.run([sys.executable, str(ROOT / "src" / "01_download" / "check_sources.py")], cwd=ROOT)
-    sys.exit(r.returncode)
+    sys.exit(subprocess.run(check, cwd=ROOT).returncode)
 
 
 if __name__ == "__main__":

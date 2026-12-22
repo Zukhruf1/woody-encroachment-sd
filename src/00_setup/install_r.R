@@ -9,9 +9,10 @@ pkgs <- c("fixest", "modelsummary", "ggplot2", "renv")
 for (p in pkgs) {
   if (!requireNamespace(p, quietly = TRUE)) {
     message("Installing ", p)
-    tryCatch(install.packages(p, lib = lib, type = "binary", dependencies = TRUE),
+    tryCatch(install.packages(p, lib = lib),
              error = function(e) message("FAILED ", p, ": ", conditionMessage(e)))
   }
 }
 ip <- installed.packages(lib.loc = .libPaths())
 for (p in pkgs) cat(sprintf("%s\t%s\n", p, if (p %in% rownames(ip)) ip[p, "Version"] else "NOT INSTALLED"))
+if (!all(pkgs %in% rownames(ip))) quit(status = 1)

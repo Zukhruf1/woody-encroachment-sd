@@ -9,7 +9,7 @@ Items:
  report_refs  every figure/table referenced in report.md exists; report.pdf and report.docx exist
  numbers      numbers_audit.csv covers every number in report.md; 'result' rows match their table cell
  placeholders no TODO/TBD/lorem/placeholder in code or results (lit-review placeholder in report allowed)
- cleanroom    latest clean-room rerun report says all tables reproduced to 6 significant digits, and is newer than code
+ cleanroom    latest clean-room rerun report says all tables reproduced to 6 significant digits, and tested this version of the code
  scorecard    accuracy_scorecard.csv has checks V1–V8 with existing evidence files
  tests        pytest tests/ passes
  secrets      .env (NASS API key) is git-ignored and untracked; if present, its key is in no tracked file or commit
@@ -22,6 +22,8 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+
+from common import code_sha256
 
 ROOT = Path(__file__).resolve().parents[1]
 PY = sys.executable
@@ -221,10 +223,9 @@ def cleanroom():
     if not st.exists():
         return False, "no clean-room report (run `make cleanroom`)"
     r = read_csv(st)[0]
-    newest_code = max(p.stat().st_mtime for p in (ROOT / "src").rglob("*.py"))
-    fresh = st.stat().st_mtime >= newest_code
+    fresh = r.get("code_sha256") == code_sha256()
     ok = r["status"] == "PASS" and fresh
-    return ok, f"{r['tables_compared']} tables, {r['cells_compared']} cells, mismatches {r['mismatches']}; status {r['status']}; newer than code: {fresh}"
+    return ok, f"{r['tables_compared']} tables, {r['cells_compared']} cells, mismatches {r['mismatches']}; status {r['status']}; same code: {fresh}"
 
 
 def scorecard():

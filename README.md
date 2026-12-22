@@ -119,12 +119,11 @@ terms do not allow redistribution are cited and linked, and only the numbers the
 |---|---|---|
 | Python | 3.12.13 | Packages in `requirements.txt` (full tested set) and `requirements.in` (direct: esda 2.10.0, geopandas 1.2.0, libpysal 4.15.1, matplotlib 3.11.2, numpy 2.5.5, pandas 3.1.1, rasterio 1.5.2, scipy 1.18.1, statsmodels 0.15.0, and others) |
 | R | 4.5.3 | fixest 0.14.2, modelsummary 2.6.0, ggplot2 4.0.2; exact versions in `renv.lock` |
-| GNU make | 4.4.1 | Optional: `run_all.ps1` and `run_all.sh` do the same without make |
+| GNU make | 4.4.1 | Optional shortcuts; not needed |
 | pandoc | 3.14 | Report and README conversion |
 | typst | 0.15.1 | PDF engine |
 
-- **Run time.** About 5 minutes for `make all` on a 2026 Windows 11 laptop, and about the same again for
-  `make cleanroom`. Downloading the Release zips (about 450 MB) depends on your connection.
+- **Run time.** About 5 minutes for the rebuild on a 2026 Windows 11 laptop. Downloading the Release zips (about 450 MB) depends on your connection.
 - **Disk.** About 1.4 GB for the unzipped raw data, plus the zips while they are being extracted.
 - **Randomness.** All random steps use the fixed seed 20261126. They are the Monte Carlo draws, the permutation tests
   and the bootstrap.
@@ -141,29 +140,53 @@ terms do not allow redistribution are cited and linked, and only the numbers the
 | `src/04_models/` | Part C in Python and R (`partC_ppml.py`, `partC_ppml.R`, compared by `partC_compare.py`; a Stata version for reference, not executed); Part D (`partD_adoption.py`) |
 | `src/05_figures/` | County maps (`maps.py`); key-finding figures: `fig0_overview.py`, `figs_partA.py`, `figs_partB.py` (Python), `figs_partC.R`, `figs_partD.R` (R, ggplot2) |
 | `src/06_report/` | Assembles the hypothesis table, builds the report with a number auditor, checks references, writes the scorecard |
+| `src/run_all.py` | The ordered list of pipeline steps; `run_all.ps1`, `run_all.sh` and the Makefile call it |
 | `src/verify.py`, `src/cleanroom.py` | Validation suite and rebuild-from-raw check |
-| `tests/` | Acceptance tests on the real data and results |
+| `tests/` | Acceptance tests on the real data and results; the paper's headline numbers; an independent recalculation |
 | `docs/` | Hypotheses, decision log, methods, plain-words results, worked example |
 
 [`docs/methods.md`](docs/methods.md) describes each stage in more detail.
 
 ## Instructions to Replicators
 
-1. Create the Python environment and install the R packages:
-   ```
-   uv venv --python 3.12 .venv
-   uv pip install --python .venv/Scripts/python.exe -r requirements.txt
-   Rscript src/00_setup/install_r.R      # or renv::restore() for the exact versions
-   ```
-2. Fetch the large data files from the GitHub Release (checks every sha256): `make fetch_release`
-3. Run everything: `make all`
-4. Check everything: `make verify` must end with `VERIFY ALL: PASS`
-5. Optionally, rebuild from raw data and compare every table: `make cleanroom`
+**Windows, in PowerShell.** Install the tools once, then open a new PowerShell window:
 
-Without make, use `powershell -ExecutionPolicy Bypass -File run_all.ps1 -FetchRelease` on Windows or
-`bash run_all.sh --fetch-release` elsewhere.
+```
+winget install --id Git.Git -e
+winget install --id astral-sh.uv -e
+winget install --id RProject.R -e
+winget install --id JohnMacFarlane.Pandoc -e
+winget install --id Typst.Typst -e
+```
 
-If R is not at its default Windows path, set `RS=Rscript`. If typst is not on your PATH, set `TYPST_EXE`.
+Then three commands reproduce the study:
+
+```
+git clone https://github.com/Zukhruf1/woody-encroachment-sd
+cd woody-encroachment-sd
+powershell -ExecutionPolicy Bypass -File run_all.ps1
+```
+
+**macOS or Linux.** Install git, uv, R, pandoc and typst, clone in the same way, and run `bash run_all.sh`.
+
+The script sets up Python and R, downloads the data (about 450 MB, every sha256 checked; an interrupted download
+resumes), deletes the published tables, rebuilds them from the raw data and compares every cell. A successful run ends
+with these two lines, among others:
+
+```
+CLEANROOM: PASS — 63 tables, 904666 cells, 0 mismatches
+VERIFY ALL: PASS
+```
+
+- **Check the paper's numbers only:** `.venv/Scripts/python.exe -m pytest -q tests` compares the headline numbers printed in
+  the paper with the result tables.
+- **Check without this project's code:** `.venv/Scripts/python.exe tests/independent_check.py` recalculates the main
+  findings from the raw files by a different method.
+- **Run one stage:** `run_all.ps1 models`, for example. The stages are listed in [`src/run_all.py`](src/run_all.py).
+  With GNU make, `make models` does the same.
+
+`install_r.R` installs current R packages; `renv::restore()` gives the exact versions in `renv.lock`. If R or typst is
+not found, set `RS` (path to Rscript) or `TYPST_EXE`.
 
 `make download` re-fetches every source from its provider instead of the Release. It needs a free NASS Quick Stats API
 key in a `.env` file (`NASS_API_KEY=...`), which git ignores. Some NRCS pages block scripted clients and were saved
@@ -196,8 +219,8 @@ All exhibits are written to `results/figures/` as 300 dpi PNG and PDF (maps as P
 
 ## Validation
 
-`make verify` runs every check below and fails if any slips. The one check that fails by design, the WLFW level
-(below), passes `make verify` only because its cause is documented in decision log D-018. The scorecard is in
+The last step of `run_all.ps1` runs every check below and fails if any slips. The one check that fails by design, the WLFW level
+(below), passes only because its cause is documented in decision log D-018. The scorecard is in
 `results/accuracy_scorecard.csv`.
 
 - **Raw data.** Every raw file matches its recorded sha256.
@@ -221,6 +244,13 @@ within 6.5% of WLFW's, but the 2022 level is 22.5% higher. The reason is the ana
 
 ## Limitations
 
+- **The increase is a 1990-to-2022 comparison, not evidence of a steady rise.** In the WLFW annual series, South Dakota tree
+  area grew through the 1990s, peaked in the mid-2000s at about 793,000 acres and was 736,000 acres in 2022. In
+  the years used here it kept rising after 2012 (857,000 to 902,000 acres), so the two series disagree about the last decade.
+- The confidence interval for the mean change (0.57 to 1.38) treats counties as independent. Allowing for correlation
+  between counties within 200 km widens it to about 0.27 to 1.64, still above zero (`tests/independent_check.py`).
+- H-B2 mostly reflects the NRCS cost schedule: hand removal is listed at $77.30 per acre and clearing a heavy stand at
+  $587.87. Both acres have a negative NPV without EQIP; the lightly infested acre loses less.
 - The budget values grazing only. Wildlife, water, wildfire risk and land value are left out, so it understates the
   case for control wherever those matter.
 - The Part C association rests mainly on two counties, and 16 counties with suppressed EQIP totals are excluded. Those
