@@ -25,9 +25,8 @@ import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from common import CLEAN, FIGS, SEED, TABLES  # noqa: E402
+from common import AC_PER_PX, CLEAN, FIGS, SEED, TABLES  # noqa: E402
 
-AC_PER_PX = 900 / 4046.8564224
 # Fixed parameters with their sources and page references: data/raw/params/parameters.csv
 _PAR = pd.read_csv(Path(__file__).resolve().parents[2] / "data" / "raw" / "params" / "parameters.csv").set_index("parameter")
 

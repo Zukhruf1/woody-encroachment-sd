@@ -1,0 +1,32 @@
+claim,printed,table,where,column,stat
+Tree acres 1990,722452,partA_validation_state,mask == 'main',tree_ac_1990,first
+Tree acres 2022,901996,partA_validation_state,mask == 'main',tree_ac_2022,first
+"Change since 1990 against WLFW, %",-6.5,partA_validation_state,mask == 'main',change_pct_diff,first
+"2022 level against WLFW, %",22.5,partA_validation_state,mask == 'main',level_pct_diff,first
+Counties with an increase,49,report_derived,item == 'n_increase',value,first
+"Mean change, pp",0.96,partA_tests,hypothesis == 'H-A1',effect,first
+"Mean change, CI low",0.57,partA_tests,hypothesis == 'H-A1',ci_low,first
+"Mean change, CI high",1.38,partA_tests,hypothesis == 'H-A1',ci_high,first
+Moran's I,0.436,partA_tests,hypothesis == 'H-A2',statistic,first
+East against West River p,0.426,partA_tests,hypothesis == 'H-A3',p_value,first
+"East against West River p, forest removed",0.013,partA_sensitivity,variant.str.contains('forest'),mannwhitney_p,first
+"NPV medium, lowest region",-502,partB_npv_central,cost_set == 'mechanical' and infestation == 'medium' and horizon == 20 and not eqip,npv_usd_per_ac,min
+"NPV medium, highest region",-401,partB_npv_central,cost_set == 'mechanical' and infestation == 'medium' and horizon == 20 and not eqip,npv_usd_per_ac,max
+"NPV medium with EQIP, lowest region",-158,partB_npv_central,cost_set == 'mechanical' and infestation == 'medium' and horizon == 20 and eqip,npv_usd_per_ac,min
+"NPV medium with EQIP, highest region",-57,partB_npv_central,cost_set == 'mechanical' and infestation == 'medium' and horizon == 20 and eqip,npv_usd_per_ac,max
+"Largest P(NPV > 0), medium",0.00,partB_mc_npv,cost_set == 'mechanical' and infestation == 'medium' and not eqip,p_npv_gt0,max
+"Largest P(NPV > 0), medium with EQIP",0.19,partB_mc_npv,cost_set == 'mechanical' and infestation == 'medium' and eqip,p_npv_gt0,max
+"Low minus heavy NPV, smallest",376,partB_mc_lowvsheavy,cost_set == 'mechanical' and not eqip,mean_diff_low_minus_heavy,min
+"Low minus heavy NPV, largest",506,partB_mc_lowvsheavy,cost_set == 'mechanical' and not eqip,mean_diff_low_minus_heavy,max
+Statewide base NPV,-409.91,partB_tornado,,base,first
+Gregory County NPV (R),-350.46,partB_hand_check,,npv_hand,first
+Incidence rate ratio,2.79,partC_appendix,"model == 'PPML main, HC3 robust SE' and term == 'tree_chg_pp_1990_2012'",irr,first
+HC3 p,0.072,partC_appendix,"model == 'PPML main, HC3 robust SE' and term == 'tree_chg_pp_1990_2012'",p,first
+Permutation p,0.013,partC_placebo,,p_perm_two_sided,first
+IRR without Gregory,1.93,partC_appendix,model == 'PPML drop Gregory' and term == 'tree_chg_pp_1990_2012',irr,first
+IRR without Charles Mix,2.16,partC_appendix,model == 'PPML drop Charles Mix' and term == 'tree_chg_pp_1990_2012',irr,first
+p without both,0.50,partC_appendix,model == 'PPML drop Gregory and Charles Mix' and term == 'tree_chg_pp_1990_2012',p,first
+Counties with any obligation,14,partC_sample_summary,,n_nonzero,first
+Share of the two largest counties,0.56,partC_sample_summary,,top2_share,first
+Grazing AME,-0.0022,partD_ame,model == 'H-D1 main',ame,first
+Grazing AME p,0.835,partD_ame,model == 'H-D1 main',p,first

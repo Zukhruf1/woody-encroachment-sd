@@ -1,6 +1,7 @@
-"""Independent recalculation of the main findings. It imports none of the project's code, reads the raw files, and does the
-tree-cover step the other way round: the project moves satellite pixels onto the land-cover grid, this script keeps the
+"""Independent recalculation of the main findings. It imports none of the project's code and does the tree-cover step from the
+raw files the other way round: the project moves satellite pixels onto the land-cover grid, this script keeps the
 satellite grid (every second row and column, exact pixel areas) and moves the land-cover map onto it.
+The budget bound reads its parameters from the result tables.
 Run:  .venv/Scripts/python.exe tests/independent_check.py   (under a minute; prints results, writes nothing)"""
 from pathlib import Path
 
@@ -15,6 +16,7 @@ from rasterio.windows import Window
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
+TB = ROOT / "results" / "tables"
 ACRE = 4046.8564224
 
 
@@ -58,23 +60,26 @@ def spatial_ci(x, c, km):
 def main():
     c, area, trees = tree_acres()
     x = 100 * (trees[2022] - trees[1990]) / area
-    print("1. Tree cover, recalculated from the raw rasters (paper: 722,452 and 901,996 acres; +0.96 pp; 49 counties)")
-    print(f"   {trees[1990].sum():,.0f} acres in 1990, {trees[2022].sum():,.0f} in 2022; mean change {x.mean():+.2f} pp; "
-          f"{(x > 0).sum()} of 66 counties up")
-    print("   95% CI of the mean if nearby counties are correlated (the paper's 0.57 to 1.38 treats them as independent):")
+    v = pd.read_csv(TB / "partA_validation_state.csv").set_index("mask").loc["main"]
+    a1 = pd.read_csv(TB / "partA_tests.csv").set_index("hypothesis").loc["H-A1"]
+    print("1. Tree cover, recalculated from the raw rasters (published value in brackets)")
+    print(f"   1990: {trees[1990].sum():,.0f} acres [{v.tree_ac_1990:,.0f}];  2022: {trees[2022].sum():,.0f} [{v.tree_ac_2022:,.0f}];  "
+          f"mean county change {x.mean():+.2f} pp [{a1.effect:+.2f}];  {(x > 0).sum()} of {len(x)} counties up")
+    print(f"   95% CI of the mean, counties independent [{a1.ci_low:.2f} to {a1.ci_high:.2f}]; if nearby counties are correlated:")
     for km in (100, 200, 300):
         print("     within {} km: {:.2f} to {:.2f}".format(km, *spatial_ci(x, c, km)))
 
-    w = pd.read_csv(RAW / "wlfw/wlfw_sd_data.csv").set_index("year").treeArea
-    print("2. Timing, from the WLFW annual series (thousand acres):",
-          ", ".join(f"{y} {w[y] / 1000:.0f}" for y in (1990, 1995, 2000, w.idxmax(), 2010, 2015, 2022)),
-          f"(peak {w.idxmax()})")
+    w = pd.read_csv(RAW / "wlfw/wlfw_sd_data.csv").set_index("year").treeArea / 1000
+    print(f"2. Timing in the WLFW annual series: {w.iloc[0]:.0f} thousand acres in {w.index[0]}, peak {w.max():.0f} in {w.idxmax()}, "
+          f"{w.iloc[-1]:.0f} in {w.index[-1]}")
 
+    p = pd.read_csv(TB / "partB_parameters_global.csv").set_index("param").central
+    beta = pd.read_csv(TB / "partB_parameters_region.csv").beta_lb_per_canopy_ac
+    annuity = sum((1 + p.discount_rate) ** -t for t in range(1, int(p.horizon_yr) + 1))
+    bound = beta * p.harvest_efficiency / p.lb_per_aum * p.aum_price_usd_2025 * annuity
     print("3. Can grazing value ever cover the cost? Upper bound: full canopy, all forage back in year 1, no retreatment")
-    b = pd.read_csv(ROOT / "results/tables/partB_parameters_region.csv").set_index("sdsu_region").beta_lb_per_canopy_ac
-    bound = b * 0.25 / 780 * 36.50 * sum(1.05 ** -t for t in range(1, 21))
-    print(f"   20-year benefit at central prices: ${bound.min():,.0f} to ${bound.max():,.0f} per acre across regions, against a "
-          "cost of $458.61 (medium) or $587.87 (heavy)")
+    print(f"   benefit at central prices ${bound.min():,.0f} to ${bound.max():,.0f} per acre across regions; "
+          f"cost ${p.mechanical_cost_medium_usd_per_ac:,.2f} (medium), ${p.mechanical_cost_heavy_usd_per_ac:,.2f} (heavy)")
 
 
 if __name__ == "__main__":

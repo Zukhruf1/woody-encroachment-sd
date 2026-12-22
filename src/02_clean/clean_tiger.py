@@ -7,9 +7,8 @@ from pathlib import Path
 import geopandas as gpd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from common import CLEAN, RAW, log_cleaning  # noqa: E402
+from common import CLEAN, M2_PER_ACRE, RAW, log_cleaning  # noqa: E402
 
-M2_PER_ACRE = 4046.8564224
 
 
 def main():

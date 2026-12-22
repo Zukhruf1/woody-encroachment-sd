@@ -1,6 +1,7 @@
 """Build report/report.md (→ PDF via pandoc+typst, → DOCX via pandoc) and report/extension_factsheet.md.
 Every number comes from a results table (Auditor.v / .cell) or is a logged design literal (Auditor.lit); the build fails
 if any number in a document is untraced. Writes numbers_audit.csv and results/tables/report_derived.csv."""
+import os
 import shutil
 import subprocess
 import sys
@@ -18,11 +19,7 @@ import report_text  # noqa: E402
 TB = "results/tables/"
 DER = TB + "report_derived.csv"
 HO = TB + "hypothesis_outcomes.csv"
-import os  # noqa: E402
-import shutil as _sh  # noqa: E402
-# Typst (PDF engine): TYPST_EXE, else on PATH, else the default winget location
-TYPST = Path(os.environ.get("TYPST_EXE") or _sh.which("typst") or os.path.join(os.environ.get("LOCALAPPDATA", ""), r"Microsoft\WinGet\Packages\Typst.Typst_Microsoft.Winget.Source_8wekyb3d8bbwe\typst-x86_64-pc-windows-msvc\typst.exe"))
-
+TYPST = os.environ.get("TYPST_EXE") or shutil.which("typst") or "typst"  # PDF engine
 
 def derived():
     p = pd.read_csv(CLEAN / "county_panel.csv", dtype={"fips": str})
@@ -129,7 +126,7 @@ def main():
         subprocess.run(["pandoc", f"{name}.md", "-s", "-t", "typst", "-o", f"{name}.typ", "-V", "papersize=us-letter",
                         "-V", "margin.x=2.0cm", "-V", "margin.y=1.9cm", "-V", "fontsize=10pt", *extra],
                        cwd=rep, check=True, timeout=300)
-        r = subprocess.run([str(TYPST), "compile", "--root", str(ROOT), f"{name}.typ", f"{name}.pdf"], cwd=rep,
+        r = subprocess.run([TYPST, "compile", "--root", str(ROOT), f"{name}.typ", f"{name}.pdf"], cwd=rep,
                            capture_output=True, text=True, timeout=600)
         if r.returncode != 0:
             raise SystemExit(f"FAIL pdf {name}: " + r.stderr[-2000:])
@@ -139,7 +136,7 @@ def main():
                     "-V", "margin.x=1.6cm", "-V", "margin.y=1.8cm", "-V", "fontsize=9pt",
                     "--include-in-header", str(Path(__file__).resolve().parent / "readme_style.typ")],
                    cwd=ROOT, check=True, timeout=300)
-    r = subprocess.run([str(TYPST), "compile", "--root", str(ROOT), "README.typ", "README.pdf"], cwd=ROOT,
+    r = subprocess.run([TYPST, "compile", "--root", str(ROOT), "README.typ", "README.pdf"], cwd=ROOT,
                        capture_output=True, text=True, timeout=600)
     if r.returncode != 0:
         raise SystemExit("FAIL pdf README: " + r.stderr[-2000:])

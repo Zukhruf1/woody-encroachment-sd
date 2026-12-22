@@ -15,10 +15,8 @@ from libpysal.weights import Queen
 from scipy import stats
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from common import CLEAN, SEED, TABLES  # noqa: E402
+from common import AC_PER_PX, CLEAN, SEED, TABLES  # noqa: E402
 
-AC_PER_PX = 900 / 4046.8564224
-WLFW_2022, WLFW_CHG = None, None  # read from the WLFW state table, never typed in
 
 
 def validation(panel):

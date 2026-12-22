@@ -12,10 +12,9 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import CLEAN, FIGS, TABLES  # noqa: E402
+from common import AC_PER_PX, CLEAN, FIGS, TABLES  # noqa: E402
 from style import OKABE_ITO, save  # noqa: E402
 
-AC_PER_PX = 900 / 4046.8564224
 
 
 def statewide_series():

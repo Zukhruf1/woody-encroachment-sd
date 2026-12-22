@@ -42,7 +42,7 @@ five minutes once the data are in place.
 ## Technical Methods and Research Skills
 
 Each line links to the code that does the work and the output it writes. A longer guide, organised by research
-task with function names and line ranges, is in [`docs/technical_research_guide.md`](docs/technical_research_guide.md);
+task with function names, is in [`docs/technical_research_guide.md`](docs/technical_research_guide.md);
 the pipeline from raw data to report is in [`docs/code_walkthrough.md`](docs/code_walkthrough.md).
 
 **Econometric and statistical analysis**

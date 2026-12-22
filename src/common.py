@@ -18,6 +18,8 @@ for _d in (CLEAN, TABLES, FIGS, LOGS):
 
 SD_FIPS = "46"
 SEED = 20261126
+M2_PER_ACRE = 4046.8564224
+AC_PER_PX = 30 * 30 / M2_PER_ACRE  # one 30 m pixel in acres
 
 CLEAN_LOG = LOGS / "cleaning_log.csv"
 CLEAN_FIELDS = ["source", "step", "rows_in", "rows_out", "values_recoded", "values_flagged", "reason"]

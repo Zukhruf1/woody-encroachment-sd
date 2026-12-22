@@ -12,9 +12,8 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from common import CLEAN, log_cleaning  # noqa: E402
+from common import AC_PER_PX, CLEAN, log_cleaning  # noqa: E402
 
-AC_PER_PX = 900 / 4046.8564224
 YEARS = [1990, 2012, 2017, 2022, 2025]
 RENT_YEAR = 2025
 

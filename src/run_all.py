@@ -8,7 +8,7 @@ Usage:  python src/run_all.py [stage ...]
   cleanroom    delete data/clean and results, rebuild, compare every table cell with the previous version
   verify       validation suite
   download     re-fetch every source from its provider (needs a NASS API key; not part of `all`)
-Rscript is taken from the RS environment variable, then PATH, then the newest R in C:/Program Files/R."""
+Rscript is taken from the RS environment variable, then PATH, then the newest R in Program Files."""
 import os
 import re
 import shutil
@@ -45,15 +45,13 @@ def rscript():
     if found:
         return found
     version = lambda p: [int(n) for n in re.findall(r"\d+", p.parents[1].name)]  # noqa: E731
-    installed = sorted(Path("C:/Program Files/R").glob("R-*/bin/Rscript.exe"), key=version)
+    installed = sorted(Path(os.environ.get("ProgramFiles", ".")).glob("R/R-*/bin/Rscript.exe"), key=version)
     return str(installed[-1]) if installed else None
 
 
 def check_tools(r):
     from importlib.util import find_spec
-    typst = os.environ.get("TYPST_EXE") or shutil.which("typst") or list(
-        Path(os.environ.get("LOCALAPPDATA", ".")).glob("Microsoft/WinGet/Packages/Typst.Typst*/*/typst.exe"))
-    missing = [n for n, ok in (("R", r), ("pandoc", shutil.which("pandoc")), ("typst", typst),
+    missing = [n for n, ok in (("R", r), ("pandoc", shutil.which("pandoc")), ("typst", os.environ.get("TYPST_EXE") or shutil.which("typst")),
                                ("the packages in requirements.txt", find_spec("rasterio"))) if not ok]
     if missing:
         raise SystemExit(f"Missing: {', '.join(missing)}. See 'Instructions to Replicators' in README.md, then open a new terminal.")
