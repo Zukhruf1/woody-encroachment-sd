@@ -4,7 +4,6 @@
   lit(...)  a design literal (year, practice code, fixed parameter, citation detail) logged as 'literal' with a reason.
 After rendering, check(md) fails if any number token in the document is not in the audit."""
 import csv
-import re
 import sys
 from pathlib import Path
 

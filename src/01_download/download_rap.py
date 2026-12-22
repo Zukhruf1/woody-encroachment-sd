@@ -9,7 +9,6 @@ import sys
 import time
 
 import geopandas as gpd
-import numpy as np
 import rasterio
 from rasterio.windows import Window, from_bounds
 

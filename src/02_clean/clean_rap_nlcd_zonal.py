@@ -24,7 +24,6 @@ import rasterio
 from rasterio.features import rasterize
 from rasterio.merge import merge
 from rasterio.warp import Resampling, reproject
-from rasterio.windows import Window
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import CLEAN, RAW, log_cleaning  # noqa: E402

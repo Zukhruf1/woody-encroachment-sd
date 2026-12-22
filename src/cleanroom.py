@@ -49,6 +49,7 @@ def read(p):
 
 
 def main():
+    code = code_sha256()
     before = files()
     if SNAP.exists():
         shutil.rmtree(SNAP)
@@ -118,7 +119,7 @@ def main():
         w.writeheader()
         w.writerow(dict(status=status, tables_compared=len(before), cells_compared=cells, mismatches=mism, make_exit=r.returncode,
                         commit=commit, started=t0.isoformat(timespec="seconds"),
-                        minutes=round((dt.datetime.now() - t0).total_seconds() / 60, 1), code_sha256=code_sha256()))
+                        minutes=round((dt.datetime.now() - t0).total_seconds() / 60, 1), code_sha256=code))
     subprocess.run([PY, str(ROOT / "src" / "06_report" / "scorecard.py")], cwd=ROOT)
     shutil.rmtree(SNAP)
     print(f"CLEANROOM: {status} — {len(before)} tables, {cells} cells, {mism} mismatches")

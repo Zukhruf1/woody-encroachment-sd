@@ -5,6 +5,7 @@ reported here and in the scorecard; it does not stop the build, because no resul
 import csv
 import datetime as dt
 import re
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import requests
@@ -22,20 +23,25 @@ def entries():
         yield key, (url.group(1) if url else ""), (doi.group(1) if doi else "")
 
 
+def http_status(url):
+    try:
+        with requests.get(url, headers=H, timeout=30, stream=True) as r:
+            return str(r.status_code)
+    except requests.RequestException as e:  # network refusal or timeout
+        return type(e).__name__
+
+
 def main():
     with open(ROOT / "MANIFEST.csv", newline="", encoding="utf-8-sig") as f:
         man = list(csv.DictReader(f))
     man_urls = {r["url"]: r for r in man}
     rows, ok_all = [], True
-    for key, url, doi in entries():
-        status, how = "", ""
+    refs = list(entries())
+    with ThreadPoolExecutor(8) as pool:
+        live = dict(pool.map(lambda u: (u, http_status(u)), {url for _, url, _ in refs if url}))
+    for key, url, doi in refs:
+        status, how = live.get(url, ""), ""
         if url:
-            try:
-                r = requests.get(url, headers=H, timeout=45, stream=True, allow_redirects=True)
-                status = str(r.status_code)
-                r.close()
-            except Exception as e:  # network refusal or timeout
-                status = type(e).__name__
             if status == "200":
                 how = "reachable now"
             else:
