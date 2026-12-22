@@ -1,12 +1,14 @@
 """The pipeline: one ordered list of steps, used by run_all.ps1, run_all.sh, the Makefile and cleanroom.py.
 
 Usage:  python src/run_all.py [stage ...]
-  no stage     fetch, cleanroom, verify: get the data, rebuild everything, compare it with the published tables
+  no stage     fetch, cleanroom, verify, findings: get the data, rebuild everything, compare it with the published
+               tables, run the checks, print the main results
   all          rebuild everything from data/raw (check, clean_data, analysis, models, summary, figures, report, audit)
   setup_r      install the R packages
   fetch        download the large data files from the GitHub Release (skipped when they are already in place)
   cleanroom    delete data/clean and results, rebuild, compare every table cell with the previous version
   verify       validation suite
+  findings     print the main results from the current tables
   download     re-fetch every source from its provider (needs a NASS API key; not part of `all`)
 Rscript is taken from the RS environment variable, then PATH, then the newest R in Program Files."""
 import os
@@ -36,6 +38,7 @@ EXTRA = {
     "fetch": ["01_download/fetch_release.py"],
     "cleanroom": ["cleanroom.py"],
     "verify": ["verify.py"],
+    "findings": ["06_report/print_findings.py"],
     "download": [f"01_download/download_{s}.py" for s in ("static", "wlfw_counties", "nass", "rap", "nlcd", "landfire_bps")],
 }
 
@@ -58,7 +61,7 @@ def check_tools(r):
 
 
 def main():
-    stages = sys.argv[1:] or ["fetch", "cleanroom", "verify"]
+    stages = sys.argv[1:] or ["fetch", "cleanroom", "verify", "findings"]
     stages = [s for a in stages for s in (STAGES if a == "all" else [a])]
     unknown = [s for s in stages if s not in STAGES and s not in EXTRA]
     if unknown:

@@ -112,6 +112,7 @@ Figures are drawn only from `results/tables/` and `data/clean/`. No figure scrip
 | [`auditor.py`](../src/06_report/auditor.py) | Resolves those calls, formats the numbers and records each one in `numbers_audit.csv` |
 | [`build_report.py`](../src/06_report/build_report.py) | Writes `report/report.md` and converts it and the README to PDF and Word with pandoc and typst |
 | [`url_recheck.py`](../src/06_report/url_recheck.py) | Checks every reference link and logs the result |
+| [`print_findings.py`](../src/06_report/print_findings.py) | Prints the main results from the current tables |
 | [`scorecard.py`](../src/06_report/scorecard.py) | Writes `results/accuracy_scorecard.csv` from the validation outputs |
 
 ## Stage 8. Validation

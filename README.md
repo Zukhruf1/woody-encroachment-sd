@@ -170,8 +170,8 @@ powershell -ExecutionPolicy Bypass -File run_all.ps1
 **macOS or Linux.** Install git, uv, R, pandoc and typst, clone in the same way, and run `bash run_all.sh`.
 
 The script sets up Python and R, downloads the data (about 450 MB, every sha256 checked; an interrupted download
-resumes), deletes the published tables, rebuilds them from the raw data and compares every cell. A successful run ends
-with these two lines, among others:
+resumes), deletes the published tables, rebuilds them from the raw data and compares every cell. A successful run shows
+these two lines, then prints the main findings:
 
 ```
 CLEANROOM: PASS — 63 tables, 904666 cells, 0 mismatches
