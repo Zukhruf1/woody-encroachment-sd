@@ -1,2 +1,2 @@
-status,tables_compared,cells_compared,mismatches,make_exit,commit,started,minutes
-PASS,63,904666,0,0,c19929c,2026-12-17T12:22:30,4.0
+status,tables_compared,cells_compared,mismatches,make_exit,commit,started,minutes,code_sha256
+PASS,63,904666,0,0,ca519b8,2026-12-22T23:41:28,4.0,800c6b27b86ff683e7b57a81741ba689944426c459b34dae5ea9028b61109cec

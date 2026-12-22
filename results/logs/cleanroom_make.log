@@ -1,11 +1,10 @@
-make[1]: Entering directory '~/woody-encroachment-sd'
-.venv/Scripts/python.exe src/01_download/check_sources.py
+>> 01_download/check_sources.py
 CHECK SOURCES: PASS (150 files, 15 sources)
-.venv/Scripts/python.exe src/02_clean/clean_tiger.py
+>> 02_clean/clean_tiger.py
 OK clean_tiger: 66 counties
-.venv/Scripts/python.exe src/02_clean/clean_nass.py
+>> 02_clean/clean_nass.py
 OK clean_nass
-.venv/Scripts/python.exe src/02_clean/clean_nrcs_payment.py
+>> 02_clean/clean_nrcs_payment.py
  practice                                                     scenario_name  cost_usd_per_unit  payment_usd_per_ac_regular  payment_share_of_cost_regular
       314                                  Biological Control, High Density            2353.51                     1765.14                       0.750003
       314                                   Biological Control, Low Density            1176.76                      882.57                       0.750000
@@ -28,50 +27,50 @@ OK clean_nass
       338                             Steep Terrain, Volatile or Woody Fuel             105.89                       79.41                       0.749929
       338                                                        Understory              51.64                       38.73                       0.750000
 OK clean_nrcs_payment: 20 scenarios
-.venv/Scripts/python.exe src/02_clean/clean_deflator.py
+>> 02_clean/clean_deflator.py
 OK clean_deflator: 1979–2025, base 2025
-.venv/Scripts/python.exe src/02_clean/clean_nrcs_fa.py
+>> 02_clean/clean_nrcs_fa.py
 geography levels: ['National', 'State', 'County']
                             eqip314_flag  eqip338_flag
 from_total_row_real_approx            12             3
 ok                                    45            51
 suppressed_year                        9            12
 OK clean_nrcs_fa: 66 counties; total 314+338 practices = 496
-.venv/Scripts/python.exe src/02_clean/clean_wlfw.py
+>> 02_clean/clean_wlfw.py
 OK clean_wlfw: 66 counties
-.venv/Scripts/python.exe src/02_clean/clean_regions.py
+>> 02_clean/clean_regions.py
 SDSU-region vs NASS ASD mismatches (east + South Central): 0 []
 OK clean_regions: west_river=22 gpgi=22
-.venv/Scripts/python.exe src/02_clean/clean_landfire_bps.py
+>> 02_clean/clean_landfire_bps.py
 OK clean_landfire_bps: {0: 242885186, 1: 17167404, 2: 24220975, 255: 34403}
-.venv/Scripts/python.exe src/02_clean/clean_rap_nlcd_zonal.py
+>> 02_clean/clean_rap_nlcd_zonal.py
 NLCD classes (sampled): [11, 21, 22, 23, 24, 31, 41, 42, 43, 52, 71, 81, 82, 90, 95]
-rows 1024/13796  9s
-rows 2048/13796  21s
-rows 3072/13796  32s
-rows 4096/13796  43s
-rows 5120/13796  54s
-rows 6144/13796  65s
-rows 7168/13796  75s
-rows 8192/13796  86s
-rows 9216/13796  97s
-rows 10240/13796  108s
-rows 11264/13796  118s
-rows 12288/13796  125s
-rows 13312/13796  130s
-rows 13796/13796  132s
-OK clean_rap_nlcd_zonal: 159309 histogram rows in 132s
-.venv/Scripts/python.exe src/02_clean/build_panel.py
+rows 1024/13796  10s
+rows 2048/13796  22s
+rows 3072/13796  35s
+rows 4096/13796  47s
+rows 5120/13796  59s
+rows 6144/13796  72s
+rows 7168/13796  83s
+rows 8192/13796  96s
+rows 9216/13796  109s
+rows 10240/13796  123s
+rows 11264/13796  136s
+rows 12288/13796  142s
+rows 13312/13796  147s
+rows 13796/13796  149s
+OK clean_rap_nlcd_zonal: 159309 histogram rows in 150s
+>> 02_clean/build_panel.py
 OK build_panel: 66 rows x 124 cols; EQIP 314+338 count NA in 16 counties; rent fallback 2
-.venv/Scripts/python.exe src/02_clean/write_codebook.py
+>> 02_clean/write_codebook.py
 ok CODEBOOK 124 columns
-.venv/Scripts/python.exe src/03_analysis/accounting_identities.py
+>> 03_analysis/accounting_identities.py
 {'PASS': 26, 'NOT_CHECKABLE': 3}
 Empty DataFrame
 Columns: [identity, rule, county_sum, state_total, suppressed, status]
 Index: []
 OK accounting_identities
-.venv/Scripts/python.exe src/03_analysis/partA_spatial.py
+>> 03_analysis/partA_spatial.py
                                  variant  n  tree_ac_1990  tree_ac_2022  n_increase  mean_change_pp  ci_low  ci_high  wilcoxon_p  moran_I  moran_p  mannwhitney_p
    NLCD forest (41–43) removed from mask 66   257060.8308   259874.9884          48          0.3644  0.1200   0.6212      0.0004   0.4462    0.001         0.0126
 main mask, Black Hills counties excluded 63   276202.7575   396142.5983          46          0.8792  0.4914   1.2978      0.0000   0.4999    0.001         0.1706
@@ -90,7 +89,7 @@ hypothesis   statistic  p_value    effect    ci_low  ci_high
  2017 54                      12      0.528693 0.000040
  2022 43                      23      0.609333 0.000014
 OK partA_spatial
-.venv/Scripts/python.exe src/03_analysis/partB_budget.py
+>> 03_analysis/partB_budget.py
 sdsu_region                   Central  East Central  North Central  Northeast  Northwest  South Central  Southeast  Southwest
 cost_set   infestation eqip                                                                                                  
 fire       heavy       False   -577.0        -586.0         -628.0     -484.0     -466.0         -448.0     -443.0     -472.0
@@ -118,9 +117,9 @@ hypothesis                                                                      
       H-B3                                   exploratory: prescribed fire (338; heavy uses 314) 4 of 24 region × infestation scenarios flip                                     Reject H0 at central values; not robust (Monte Carlo flip probability ≤ 0.51)
 Gregory mechanical medium no-EQIP NPV (script) = -350.4570
 OK partB_budget
-"C:/Program Files/R/R-4.5.3/bin/Rscript.exe" src/03_analysis/partB_check.R
+>> 03_analysis/partB_check.R
 OK partB_check.R: npv_hand = -350.456959, npv_script = -350.456959, abs diff = 1.137e-13
-.venv/Scripts/python.exe src/04_models/partC_ppml.py
+>> 04_models/partC_ppml.py
                         term     coef     se      p     irr
                        const -15.1686 5.8987 0.0101  0.0000
        tree_chg_pp_1990_2012   1.0248 0.2679 0.0001  2.7866
@@ -135,9 +134,9 @@ hypothesis                          variant                                     
       H-C1   robustness: model without GPGI                                                    z = 3.342 0.000832 Reject H0
 N=50; dropped 16; corr(GPGI,enc)=0.093; resid Moran I=0.119 p=0.077; placebo p=0.013
 OK partC_ppml.py
-"C:/Program Files/R/R-4.5.3/bin/Rscript.exe" src/04_models/partC_ppml.R
+>> 04_models/partC_ppml.R
 OK partC_ppml.R: beta_enc = 1.024809  se = 0.2679427 
-.venv/Scripts/python.exe src/04_models/partC_compare.py
+>> 04_models/partC_compare.py
                         term  coef_python  se_python     coef_r     se_r  abs_diff_coef  abs_diff_se  pass
                        const   -15.168580   5.898729 -15.168580 5.898726   2.074785e-11 3.892159e-06  True
        tree_chg_pp_1990_2012     1.024809   0.267944   1.024809 0.267943   1.593303e-11 1.064019e-06  True
@@ -147,7 +146,7 @@ cattle_per_rangeland_ac_2017     2.420120   1.536300   2.420120 1.536290   2.888
                   west_river    -1.230805   0.755418  -1.230805 0.755414   7.790790e-11 3.883103e-06  True
                         gpgi     1.820808   0.547706   1.820808 0.547705   2.001599e-11 1.376244e-06  True
 OK partC_compare: all terms pass
-.venv/Scripts/python.exe src/04_models/partD_adoption.py
+>> 04_models/partD_adoption.py
                                                                 check  n         min         max status suppressed
                                    share of cattle ops in [0,1], 2017 66    0.173077    0.523364   PASS        NaN
                                    share of cattle ops in [0,1], 2022 66    0.142857    0.536036   PASS        NaN
@@ -162,30 +161,30 @@ hypothesis  n  statistic  p_value                                     effect    
       H-D2 49  z = 0.045 0.964384         coef = 0.00076 share points per pp Fail to reject H0 (not evidence of no association)
 H-D1 dropped 26 counties (beef cows withheld)
 OK partD_adoption
-.venv/Scripts/python.exe src/06_report/assemble_hypotheses.py
+>> 06_report/assemble_hypotheses.py
 OK assemble_hypotheses: 18 rows covering 10 hypotheses
-.venv/Scripts/python.exe src/05_figures/maps.py
+>> 05_figures/maps.py
 OK maps: 5 figures
-.venv/Scripts/python.exe src/05_figures/fig0_overview.py
+>> 05_figures/fig0_overview.py
 OK figure fig0_hypotheses_overview
-.venv/Scripts/python.exe src/05_figures/figs_partA.py
+>> 05_figures/figs_partA.py
 OK figure figA1_validation
 OK figure figA2_east_west
-.venv/Scripts/python.exe src/05_figures/figs_partB.py
+>> 05_figures/figs_partB.py
 OK figure figB1_npv_distributions
 OK figure figB2_gregory_breakeven
 OK figure figB3_low_vs_heavy
-"C:/Program Files/R/R-4.5.3/bin/Rscript.exe" src/05_figures/figs_partC.R
+>> 05_figures/figs_partC.R
 OK figure figC1_specifications 
 OK figure figC2_permutation 
 OK figure figC3_scatter 
-"C:/Program Files/R/R-4.5.3/bin/Rscript.exe" src/05_figures/figs_partD.R
+>> 05_figures/figs_partD.R
 OK figure figD1_adoption 
-.venv/Scripts/python.exe src/06_report/build_report.py
+>> 06_report/build_report.py
 OK build_report: 371 number tokens in report.md, all traced; audit rows 362
-.venv/Scripts/python.exe src/06_report/url_recheck.py
+>> 06_report/url_recheck.py
 URL RECHECK: PASS (23/23)
-.venv/Scripts/python.exe src/06_report/scorecard.py
+>> 06_report/scorecard.py
 V1  benchmark            FAIL      change 1990–2022 -6.5% (PASS); 2022 level +22.5% (FAIL — explained in docs/decisions.md D-018)
 V2  accounting           PASS      9 equality identities hold; 16 inequality checks (suppressed counties) hold; 1 area check holds; 3 not checkable (state total suppressed); failures: 0
 V3  dual implementation  PASS      Python vs R: max |Δcoef| 2.9e-10, max |ΔSE| 1.1e-05; Gregory NPV Python -350.46 vs R -350.46
@@ -194,7 +193,6 @@ V5  clean room           FAIL      not yet run
 V6  traceability         PASS      numbers_audit: 371 number tokens in report.md (362 audit rows; a repeated number in the same context shares a row); uncovered 0 []; cell mismatches 0 []
 V7  references           PASS      23/23 references verified (reachable now, archived copy, or Crossref-verified DOI)
 V8  triangulation        REPORTED  ρ = 0.53 (2017, n = 54); ρ = 0.61 (2022, n = 43)
-make[1]: Leaving directory '~/woody-encroachment-sd'
 
 ~\woody-encroachment-sd\.venv\Lib\site-packages\statsmodels\discrete\discrete_model.py:3709: RuntimeWarning: divide by zero encountered in log
   llf = coeff + size * np.log(prob) + endog * np.log(1 - prob)
