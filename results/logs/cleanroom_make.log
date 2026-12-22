@@ -45,21 +45,21 @@ OK clean_regions: west_river=22 gpgi=22
 OK clean_landfire_bps: {0: 242885186, 1: 17167404, 2: 24220975, 255: 34403}
 >> 02_clean/clean_rap_nlcd_zonal.py
 NLCD classes (sampled): [11, 21, 22, 23, 24, 31, 41, 42, 43, 52, 71, 81, 82, 90, 95]
-rows 1024/13796  10s
-rows 2048/13796  22s
-rows 3072/13796  35s
-rows 4096/13796  47s
-rows 5120/13796  59s
-rows 6144/13796  72s
-rows 7168/13796  83s
-rows 8192/13796  96s
-rows 9216/13796  109s
-rows 10240/13796  123s
-rows 11264/13796  136s
-rows 12288/13796  142s
-rows 13312/13796  147s
-rows 13796/13796  149s
-OK clean_rap_nlcd_zonal: 159309 histogram rows in 150s
+rows 1024/13796  9s
+rows 2048/13796  20s
+rows 3072/13796  31s
+rows 4096/13796  43s
+rows 5120/13796  54s
+rows 6144/13796  65s
+rows 7168/13796  75s
+rows 8192/13796  87s
+rows 9216/13796  98s
+rows 10240/13796  110s
+rows 11264/13796  121s
+rows 12288/13796  127s
+rows 13312/13796  132s
+rows 13796/13796  133s
+OK clean_rap_nlcd_zonal: 159309 histogram rows in 134s
 >> 02_clean/build_panel.py
 OK build_panel: 66 rows x 124 cols; EQIP 314+338 count NA in 16 counties; rent fallback 2
 >> 02_clean/write_codebook.py
